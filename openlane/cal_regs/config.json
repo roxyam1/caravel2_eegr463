@@ -1,0 +1,7 @@
+{
+    "DESIGN_NAME": "cal_regs",
+    "VERILOG_FILES": "dir::src/cal_regs.v",
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 100.0,
+    "DESIGN_IS_CORE": true
+}

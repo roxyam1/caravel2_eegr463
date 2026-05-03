@@ -1,0 +1,1197 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= max_tt_025C_1v80 Corner ===================================
+
+Startpoint: wb_rst_i (input port clocked by wb_clk_i)
+Endpoint: _6460_ (recovery check against rising-edge clock wb_clk_i)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock wb_clk_i (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                 20.000000   20.000000 v input external delay
+     1    0.002654    0.008280    0.004228   20.004229 v wb_rst_i (in)
+                                                         wb_rst_i (net)
+                      0.008286    0.000000   20.004229 v input2/A (sky130_fd_sc_hd__clkbuf_1)
+     1    0.005683    0.041629    0.085434   20.089663 v input2/X (sky130_fd_sc_hd__clkbuf_1)
+                                                         net2 (net)
+                      0.041633    0.000439   20.090101 v fanout351/A (sky130_fd_sc_hd__clkbuf_8)
+     9    0.126839    0.139095    0.202437   20.292538 v fanout351/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         net351 (net)
+                      0.139493    0.007041   20.299580 v fanout350/A (sky130_fd_sc_hd__clkbuf_4)
+     7    0.065850    0.134690    0.267010   20.566589 v fanout350/X (sky130_fd_sc_hd__clkbuf_4)
+                                                         net350 (net)
+                      0.134792    0.001718   20.568306 v fanout349/A (sky130_fd_sc_hd__buf_4)
+    10    0.077732    0.106353    0.242231   20.810537 v fanout349/X (sky130_fd_sc_hd__buf_4)
+                                                         net349 (net)
+                      0.106394    0.001839   20.812376 v fanout348/A (sky130_fd_sc_hd__clkbuf_4)
+     7    0.048983    0.107842    0.228123   21.040501 v fanout348/X (sky130_fd_sc_hd__clkbuf_4)
+                                                         net348 (net)
+                      0.107856    0.001398   21.041897 v fanout347/A (sky130_fd_sc_hd__buf_4)
+    10    0.065303    0.090844    0.225713   21.267611 v fanout347/X (sky130_fd_sc_hd__buf_4)
+                                                         net347 (net)
+                      0.090984    0.002109   21.269718 v _6278_/A (sky130_fd_sc_hd__inv_2)
+     1    0.004134    0.036324    0.062149   21.331869 ^ _6278_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _0011_ (net)
+                      0.036325    0.000220   21.332088 ^ _6460_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+                                             21.332088   data arrival time
+
+                                100.000000  100.000000   clock wb_clk_i (rise edge)
+                                  0.000000  100.000000   clock source latency
+     1    0.027217    0.127525    0.089997  100.089996 ^ wb_clk_i (in)
+                                                         wb_clk_i (net)
+                      0.127701    0.000000  100.089996 ^ clkbuf_0_wb_clk_i/A (sky130_fd_sc_hd__clkbuf_16)
+     4    0.062583    0.080916    0.186205  100.276199 ^ clkbuf_0_wb_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_wb_clk_i (net)
+                      0.081479    0.005315  100.281517 ^ clkbuf_2_0__f_wb_clk_i/A (sky130_fd_sc_hd__clkbuf_16)
+    12    0.062157    0.080287    0.170324  100.451836 ^ clkbuf_2_0__f_wb_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_2_0__leaf_wb_clk_i (net)
+                      0.080497    0.002736  100.454575 ^ _6460_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                 -0.250000  100.204575   clock uncertainty
+                                  0.000000  100.204575   clock reconvergence pessimism
+                                  0.232652  100.437233   library recovery time
+                                            100.437233   data required time
+---------------------------------------------------------------------------------------------
+                                            100.437233   data required time
+                                            -21.332088   data arrival time
+---------------------------------------------------------------------------------------------
+                                             79.105141   slack (MET)
+
+
+Startpoint: wbs_adr_i[4] (input port clocked by wb_clk_i)
+Endpoint: wbs_dat_o[2] (output port clocked by wb_clk_i)
+Path Group: wb_clk_i
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock wb_clk_i (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                 20.000000   20.000000 ^ input external delay
+     1    0.002450    0.018242    0.009132   20.009132 ^ wbs_adr_i[4] (in)
+                                                         wbs_adr_i[4] (net)
+                      0.018242    0.000000   20.009132 ^ input5/A (sky130_fd_sc_hd__buf_2)
+     5    0.044592    0.218980    0.218289   20.227423 ^ input5/X (sky130_fd_sc_hd__buf_2)
+                                                         net5 (net)
+                      0.219048    0.003222   20.230644 ^ fanout345/A (sky130_fd_sc_hd__clkbuf_4)
+    10    0.054729    0.169387    0.285601   20.516245 ^ fanout345/X (sky130_fd_sc_hd__clkbuf_4)
+                                                         net345 (net)
+                      0.169407    0.001551   20.517796 ^ _3177_/A (sky130_fd_sc_hd__inv_2)
+    10    0.062890    0.150896    0.165096   20.682892 v _3177_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _2740_ (net)
+                      0.152222    0.011491   20.694384 v _3261_/A (sky130_fd_sc_hd__or2_2)
+     9    0.034995    0.132291    0.432161   21.126545 v _3261_/X (sky130_fd_sc_hd__or2_2)
+                                                         _2792_ (net)
+                      0.132372    0.003022   21.129566 v _3281_/A2 (sky130_fd_sc_hd__o221a_1)
+     1    0.002811    0.045372    0.268765   21.398331 v _3281_/X (sky130_fd_sc_hd__o221a_1)
+                                                         _2810_ (net)
+                      0.045372    0.000192   21.398523 v _3282_/C1 (sky130_fd_sc_hd__a211o_1)
+     1    0.011059    0.084592    0.268239   21.666761 v _3282_/X (sky130_fd_sc_hd__a211o_1)
+                                                         _2811_ (net)
+                      0.084602    0.000950   21.667711 v _3283_/A1 (sky130_fd_sc_hd__mux2_1)
+     1    0.002841    0.055403    0.301226   21.968937 v _3283_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _2812_ (net)
+                      0.055403    0.000197   21.969135 v _3284_/B1 (sky130_fd_sc_hd__o211a_1)
+     1    0.010602    0.072351    0.160474   22.129608 v _3284_/X (sky130_fd_sc_hd__o211a_1)
+                                                         _2813_ (net)
+                      0.072366    0.001021   22.130630 v _3285_/C1 (sky130_fd_sc_hd__a221o_1)
+     1    0.009248    0.083659    0.306406   22.437037 v _3285_/X (sky130_fd_sc_hd__a221o_1)
+                                                         net100 (net)
+                      0.083666    0.000798   22.437834 v output100/A (sky130_fd_sc_hd__buf_2)
+     1    0.034131    0.089599    0.196462   22.634295 v output100/X (sky130_fd_sc_hd__buf_2)
+                                                         wbs_dat_o[2] (net)
+                      0.089634    0.001638   22.635933 v wbs_dat_o[2] (out)
+                                             22.635933   data arrival time
+
+                                100.000000  100.000000   clock wb_clk_i (rise edge)
+                                  0.000000  100.000000   clock network delay (propagated)
+                                 -0.250000   99.750000   clock uncertainty
+                                  0.000000   99.750000   clock reconvergence pessimism
+                                -20.000000   79.750000   output external delay
+                                             79.750000   data required time
+---------------------------------------------------------------------------------------------
+                                             79.750000   data required time
+                                            -22.635933   data arrival time
+---------------------------------------------------------------------------------------------
+                                             57.114067   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= max_tt_025C_1v80 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= max_tt_025C_1v80 Corner ===================================
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_2_2__f_wb_clk_i/X                 10     18     -8 (VIOLATED)
+clkbuf_2_3__f_wb_clk_i/X                 10     16     -6 (VIOLATED)
+_6406_/Q                                 10     13     -3 (VIOLATED)
+clkbuf_2_0__f_wb_clk_i/X                 10     12     -2 (VIOLATED)
+clkbuf_2_1__f_wb_clk_i/X                 10     12     -2 (VIOLATED)
+_3172_/Y                                 10     11        (VIOLATED)
+fanout150/X                              10     11        (VIOLATED)
+fanout165/X                              10     11        (VIOLATED)
+fanout173/X                              10     11        (VIOLATED)
+fanout313/X                              10     11        (VIOLATED)
+fanout316/X                              10     11        (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 504 unannotated drivers.
+ io_in[0]
+ io_in[10]
+ io_in[11]
+ io_in[12]
+ io_in[13]
+ io_in[14]
+ io_in[15]
+ io_in[16]
+ io_in[17]
+ io_in[18]
+ io_in[19]
+ io_in[1]
+ io_in[20]
+ io_in[22]
+ io_in[23]
+ io_in[24]
+ io_in[25]
+ io_in[26]
+ io_in[27]
+ io_in[28]
+ io_in[29]
+ io_in[2]
+ io_in[30]
+ io_in[31]
+ io_in[32]
+ io_in[33]
+ io_in[34]
+ io_in[35]
+ io_in[36]
+ io_in[37]
+ io_in[3]
+ io_in[4]
+ io_in[5]
+ io_in[6]
+ io_in[7]
+ io_in[8]
+ io_in[9]
+ la_data_in[0]
+ la_data_in[100]
+ la_data_in[101]
+ la_data_in[102]
+ la_data_in[103]
+ la_data_in[104]
+ la_data_in[105]
+ la_data_in[106]
+ la_data_in[107]
+ la_data_in[108]
+ la_data_in[109]
+ la_data_in[10]
+ la_data_in[110]
+ la_data_in[111]
+ la_data_in[112]
+ la_data_in[113]
+ la_data_in[114]
+ la_data_in[115]
+ la_data_in[116]
+ la_data_in[117]
+ la_data_in[118]
+ la_data_in[119]
+ la_data_in[11]
+ la_data_in[120]
+ la_data_in[121]
+ la_data_in[122]
+ la_data_in[123]
+ la_data_in[124]
+ la_data_in[125]
+ la_data_in[126]
+ la_data_in[127]
+ la_data_in[12]
+ la_data_in[13]
+ la_data_in[14]
+ la_data_in[15]
+ la_data_in[16]
+ la_data_in[17]
+ la_data_in[18]
+ la_data_in[19]
+ la_data_in[1]
+ la_data_in[20]
+ la_data_in[21]
+ la_data_in[22]
+ la_data_in[23]
+ la_data_in[24]
+ la_data_in[25]
+ la_data_in[26]
+ la_data_in[27]
+ la_data_in[28]
+ la_data_in[29]
+ la_data_in[2]
+ la_data_in[30]
+ la_data_in[31]
+ la_data_in[32]
+ la_data_in[33]
+ la_data_in[34]
+ la_data_in[35]
+ la_data_in[36]
+ la_data_in[37]
+ la_data_in[38]
+ la_data_in[39]
+ la_data_in[3]
+ la_data_in[40]
+ la_data_in[41]
+ la_data_in[42]
+ la_data_in[43]
+ la_data_in[44]
+ la_data_in[45]
+ la_data_in[46]
+ la_data_in[47]
+ la_data_in[48]
+ la_data_in[49]
+ la_data_in[4]
+ la_data_in[50]
+ la_data_in[51]
+ la_data_in[52]
+ la_data_in[53]
+ la_data_in[54]
+ la_data_in[55]
+ la_data_in[56]
+ la_data_in[57]
+ la_data_in[58]
+ la_data_in[59]
+ la_data_in[5]
+ la_data_in[60]
+ la_data_in[61]
+ la_data_in[62]
+ la_data_in[63]
+ la_data_in[64]
+ la_data_in[65]
+ la_data_in[66]
+ la_data_in[67]
+ la_data_in[68]
+ la_data_in[69]
+ la_data_in[6]
+ la_data_in[70]
+ la_data_in[71]
+ la_data_in[72]
+ la_data_in[73]
+ la_data_in[74]
+ la_data_in[75]
+ la_data_in[76]
+ la_data_in[77]
+ la_data_in[78]
+ la_data_in[79]
+ la_data_in[7]
+ la_data_in[80]
+ la_data_in[81]
+ la_data_in[82]
+ la_data_in[83]
+ la_data_in[84]
+ la_data_in[85]
+ la_data_in[86]
+ la_data_in[87]
+ la_data_in[88]
+ la_data_in[89]
+ la_data_in[8]
+ la_data_in[90]
+ la_data_in[91]
+ la_data_in[92]
+ la_data_in[93]
+ la_data_in[94]
+ la_data_in[95]
+ la_data_in[96]
+ la_data_in[97]
+ la_data_in[98]
+ la_data_in[99]
+ la_data_in[9]
+ la_oenb[0]
+ la_oenb[100]
+ la_oenb[101]
+ la_oenb[102]
+ la_oenb[103]
+ la_oenb[104]
+ la_oenb[105]
+ la_oenb[106]
+ la_oenb[107]
+ la_oenb[108]
+ la_oenb[109]
+ la_oenb[10]
+ la_oenb[110]
+ la_oenb[111]
+ la_oenb[112]
+ la_oenb[113]
+ la_oenb[114]
+ la_oenb[115]
+ la_oenb[116]
+ la_oenb[117]
+ la_oenb[118]
+ la_oenb[119]
+ la_oenb[11]
+ la_oenb[120]
+ la_oenb[121]
+ la_oenb[122]
+ la_oenb[123]
+ la_oenb[124]
+ la_oenb[125]
+ la_oenb[126]
+ la_oenb[127]
+ la_oenb[12]
+ la_oenb[13]
+ la_oenb[14]
+ la_oenb[15]
+ la_oenb[16]
+ la_oenb[17]
+ la_oenb[18]
+ la_oenb[19]
+ la_oenb[1]
+ la_oenb[20]
+ la_oenb[21]
+ la_oenb[22]
+ la_oenb[23]
+ la_oenb[24]
+ la_oenb[25]
+ la_oenb[26]
+ la_oenb[27]
+ la_oenb[28]
+ la_oenb[29]
+ la_oenb[2]
+ la_oenb[30]
+ la_oenb[31]
+ la_oenb[32]
+ la_oenb[33]
+ la_oenb[34]
+ la_oenb[35]
+ la_oenb[36]
+ la_oenb[37]
+ la_oenb[38]
+ la_oenb[39]
+ la_oenb[3]
+ la_oenb[40]
+ la_oenb[41]
+ la_oenb[42]
+ la_oenb[43]
+ la_oenb[44]
+ la_oenb[45]
+ la_oenb[46]
+ la_oenb[47]
+ la_oenb[48]
+ la_oenb[49]
+ la_oenb[4]
+ la_oenb[50]
+ la_oenb[51]
+ la_oenb[52]
+ la_oenb[53]
+ la_oenb[54]
+ la_oenb[55]
+ la_oenb[56]
+ la_oenb[57]
+ la_oenb[58]
+ la_oenb[59]
+ la_oenb[5]
+ la_oenb[60]
+ la_oenb[61]
+ la_oenb[62]
+ la_oenb[63]
+ la_oenb[64]
+ la_oenb[65]
+ la_oenb[66]
+ la_oenb[67]
+ la_oenb[68]
+ la_oenb[69]
+ la_oenb[6]
+ la_oenb[70]
+ la_oenb[71]
+ la_oenb[72]
+ la_oenb[73]
+ la_oenb[74]
+ la_oenb[75]
+ la_oenb[76]
+ la_oenb[77]
+ la_oenb[78]
+ la_oenb[79]
+ la_oenb[7]
+ la_oenb[80]
+ la_oenb[81]
+ la_oenb[82]
+ la_oenb[83]
+ la_oenb[84]
+ la_oenb[85]
+ la_oenb[86]
+ la_oenb[87]
+ la_oenb[88]
+ la_oenb[89]
+ la_oenb[8]
+ la_oenb[90]
+ la_oenb[91]
+ la_oenb[92]
+ la_oenb[93]
+ la_oenb[94]
+ la_oenb[95]
+ la_oenb[96]
+ la_oenb[97]
+ la_oenb[98]
+ la_oenb[99]
+ la_oenb[9]
+ vccd1
+ vssd1
+ wbs_adr_i[0]
+ wbs_adr_i[10]
+ wbs_adr_i[11]
+ wbs_adr_i[12]
+ wbs_adr_i[13]
+ wbs_adr_i[14]
+ wbs_adr_i[15]
+ wbs_adr_i[16]
+ wbs_adr_i[17]
+ wbs_adr_i[18]
+ wbs_adr_i[19]
+ wbs_adr_i[1]
+ wbs_adr_i[20]
+ wbs_adr_i[21]
+ wbs_adr_i[22]
+ wbs_adr_i[23]
+ wbs_adr_i[24]
+ wbs_adr_i[25]
+ wbs_adr_i[26]
+ wbs_adr_i[27]
+ wbs_adr_i[28]
+ wbs_adr_i[29]
+ wbs_adr_i[30]
+ wbs_adr_i[31]
+ wbs_adr_i[5]
+ wbs_adr_i[6]
+ wbs_adr_i[7]
+ wbs_adr_i[8]
+ wbs_adr_i[9]
+ wbs_dat_i[16]
+ wbs_dat_i[17]
+ wbs_dat_i[18]
+ wbs_dat_i[19]
+ wbs_dat_i[20]
+ wbs_dat_i[21]
+ wbs_dat_i[22]
+ wbs_dat_i[23]
+ wbs_dat_i[24]
+ wbs_dat_i[25]
+ wbs_dat_i[26]
+ wbs_dat_i[27]
+ wbs_dat_i[28]
+ wbs_dat_i[29]
+ wbs_dat_i[30]
+ wbs_dat_i[31]
+ wbs_sel_i[0]
+ wbs_sel_i[1]
+ wbs_sel_i[2]
+ wbs_sel_i[3]
+ _6676__480/HI
+ _6677__481/HI
+ _6678__482/HI
+ _6679__483/HI
+ _6680__484/HI
+ _6681__485/HI
+ _6682__486/HI
+ _6683__487/HI
+ _6684__488/HI
+ _6685__489/HI
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ user_proj_temp_sensor_352/HI
+ user_proj_temp_sensor_353/HI
+ user_proj_temp_sensor_354/HI
+ user_proj_temp_sensor_355/HI
+ user_proj_temp_sensor_356/HI
+ user_proj_temp_sensor_357/HI
+ user_proj_temp_sensor_358/HI
+ user_proj_temp_sensor_359/HI
+ user_proj_temp_sensor_360/HI
+ user_proj_temp_sensor_361/HI
+ user_proj_temp_sensor_362/HI
+ user_proj_temp_sensor_363/HI
+ user_proj_temp_sensor_364/HI
+ user_proj_temp_sensor_365/HI
+ user_proj_temp_sensor_366/HI
+ user_proj_temp_sensor_367/HI
+ user_proj_temp_sensor_368/HI
+ user_proj_temp_sensor_369/HI
+ user_proj_temp_sensor_370/HI
+ user_proj_temp_sensor_371/HI
+ user_proj_temp_sensor_372/HI
+ user_proj_temp_sensor_373/HI
+ user_proj_temp_sensor_374/HI
+ user_proj_temp_sensor_375/HI
+ user_proj_temp_sensor_376/HI
+ user_proj_temp_sensor_377/HI
+ user_proj_temp_sensor_378/HI
+ user_proj_temp_sensor_379/HI
+ user_proj_temp_sensor_380/HI
+ user_proj_temp_sensor_381/HI
+ user_proj_temp_sensor_382/HI
+ user_proj_temp_sensor_383/HI
+ user_proj_temp_sensor_384/HI
+ user_proj_temp_sensor_385/HI
+ user_proj_temp_sensor_386/HI
+ user_proj_temp_sensor_387/HI
+ user_proj_temp_sensor_388/HI
+ user_proj_temp_sensor_389/HI
+ user_proj_temp_sensor_390/HI
+ user_proj_temp_sensor_391/HI
+ user_proj_temp_sensor_392/HI
+ user_proj_temp_sensor_393/HI
+ user_proj_temp_sensor_394/HI
+ user_proj_temp_sensor_395/HI
+ user_proj_temp_sensor_396/HI
+ user_proj_temp_sensor_397/HI
+ user_proj_temp_sensor_398/HI
+ user_proj_temp_sensor_399/HI
+ user_proj_temp_sensor_400/HI
+ user_proj_temp_sensor_401/HI
+ user_proj_temp_sensor_402/HI
+ user_proj_temp_sensor_403/HI
+ user_proj_temp_sensor_404/HI
+ user_proj_temp_sensor_405/HI
+ user_proj_temp_sensor_406/HI
+ user_proj_temp_sensor_407/HI
+ user_proj_temp_sensor_408/HI
+ user_proj_temp_sensor_409/HI
+ user_proj_temp_sensor_410/HI
+ user_proj_temp_sensor_411/HI
+ user_proj_temp_sensor_412/HI
+ user_proj_temp_sensor_413/HI
+ user_proj_temp_sensor_414/HI
+ user_proj_temp_sensor_415/HI
+ user_proj_temp_sensor_416/HI
+ user_proj_temp_sensor_417/HI
+ user_proj_temp_sensor_418/HI
+ user_proj_temp_sensor_419/HI
+ user_proj_temp_sensor_420/HI
+ user_proj_temp_sensor_421/HI
+ user_proj_temp_sensor_422/HI
+ user_proj_temp_sensor_423/HI
+ user_proj_temp_sensor_424/HI
+ user_proj_temp_sensor_425/HI
+ user_proj_temp_sensor_426/HI
+ user_proj_temp_sensor_427/HI
+ user_proj_temp_sensor_428/HI
+ user_proj_temp_sensor_429/HI
+ user_proj_temp_sensor_430/HI
+ user_proj_temp_sensor_431/HI
+ user_proj_temp_sensor_432/HI
+ user_proj_temp_sensor_433/HI
+ user_proj_temp_sensor_434/HI
+ user_proj_temp_sensor_435/HI
+ user_proj_temp_sensor_436/HI
+ user_proj_temp_sensor_437/HI
+ user_proj_temp_sensor_438/HI
+ user_proj_temp_sensor_439/HI
+ user_proj_temp_sensor_440/HI
+ user_proj_temp_sensor_441/HI
+ user_proj_temp_sensor_442/HI
+ user_proj_temp_sensor_443/HI
+ user_proj_temp_sensor_444/HI
+ user_proj_temp_sensor_445/HI
+ user_proj_temp_sensor_446/HI
+ user_proj_temp_sensor_447/HI
+ user_proj_temp_sensor_448/HI
+ user_proj_temp_sensor_449/HI
+ user_proj_temp_sensor_450/HI
+ user_proj_temp_sensor_451/HI
+ user_proj_temp_sensor_452/HI
+ user_proj_temp_sensor_453/HI
+ user_proj_temp_sensor_454/HI
+ user_proj_temp_sensor_455/HI
+ user_proj_temp_sensor_456/HI
+ user_proj_temp_sensor_457/HI
+ user_proj_temp_sensor_458/HI
+ user_proj_temp_sensor_459/HI
+ user_proj_temp_sensor_460/HI
+ user_proj_temp_sensor_461/HI
+ user_proj_temp_sensor_462/HI
+ user_proj_temp_sensor_463/HI
+ user_proj_temp_sensor_464/HI
+ user_proj_temp_sensor_465/HI
+ user_proj_temp_sensor_466/HI
+ user_proj_temp_sensor_467/HI
+ user_proj_temp_sensor_468/HI
+ user_proj_temp_sensor_469/HI
+ user_proj_temp_sensor_470/HI
+ user_proj_temp_sensor_471/HI
+ user_proj_temp_sensor_472/HI
+ user_proj_temp_sensor_473/HI
+ user_proj_temp_sensor_474/HI
+ user_proj_temp_sensor_475/HI
+ user_proj_temp_sensor_476/HI
+ user_proj_temp_sensor_477/HI
+ user_proj_temp_sensor_478/HI
+ user_proj_temp_sensor_479/HI
+ user_proj_temp_sensor_490/LO
+ user_proj_temp_sensor_491/LO
+ user_proj_temp_sensor_492/LO
+ user_proj_temp_sensor_493/LO
+ user_proj_temp_sensor_494/LO
+ user_proj_temp_sensor_495/LO
+ user_proj_temp_sensor_496/LO
+ user_proj_temp_sensor_497/LO
+ user_proj_temp_sensor_498/LO
+ user_proj_temp_sensor_499/LO
+ user_proj_temp_sensor_500/LO
+ user_proj_temp_sensor_501/LO
+ user_proj_temp_sensor_502/LO
+ user_proj_temp_sensor_503/LO
+ user_proj_temp_sensor_504/LO
+ user_proj_temp_sensor_505/LO
+ user_proj_temp_sensor_506/LO
+ user_proj_temp_sensor_507/LO
+ user_proj_temp_sensor_508/LO
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 11
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 148 unclocked register/latch pins.
+  _6302_/CLK
+  _6303_/CLK
+  _6304_/CLK
+  _6337_/CLK
+  _6338_/CLK
+  _6339_/CLK
+  _6340_/CLK
+  _6341_/CLK
+  _6342_/CLK
+  _6343_/CLK
+  _6344_/CLK
+  _6345_/CLK
+  _6346_/CLK
+  _6347_/CLK
+  _6348_/CLK
+  _6349_/CLK
+  _6350_/CLK
+  _6351_/CLK
+  _6352_/CLK
+  _6353_/CLK
+  _6354_/CLK
+  _6355_/CLK
+  _6356_/CLK
+  _6357_/CLK
+  _6358_/CLK
+  _6359_/CLK
+  _6360_/CLK
+  _6361_/CLK
+  _6362_/CLK
+  _6363_/CLK
+  _6364_/CLK
+  _6365_/CLK
+  _6366_/CLK
+  _6367_/CLK
+  _6368_/CLK
+  _6369_/CLK
+  _6370_/CLK
+  _6371_/CLK
+  _6372_/CLK
+  _6373_/CLK
+  _6374_/CLK
+  _6375_/CLK
+  _6376_/CLK
+  _6377_/CLK
+  _6378_/CLK
+  _6379_/CLK
+  _6380_/CLK
+  _6381_/CLK
+  _6382_/CLK
+  _6383_/CLK
+  _6384_/CLK
+  _6385_/CLK
+  _6386_/CLK
+  _6387_/CLK
+  _6388_/CLK
+  _6389_/CLK
+  _6390_/CLK
+  _6391_/CLK
+  _6392_/CLK
+  _6393_/CLK
+  _6394_/CLK
+  _6395_/CLK
+  _6396_/CLK
+  _6397_/CLK
+  _6398_/CLK
+  _6399_/CLK
+  _6400_/CLK
+  _6401_/CLK
+  _6402_/CLK
+  _6403_/CLK
+  _6404_/CLK
+  _6405_/CLK
+  _6406_/CLK
+  _6407_/CLK
+  _6408_/CLK
+  _6409_/CLK
+  _6410_/CLK
+  _6411_/CLK
+  _6412_/CLK
+  _6413_/CLK
+  _6414_/CLK
+  _6415_/CLK
+  _6416_/CLK
+  _6417_/CLK
+  _6418_/CLK
+  _6419_/CLK
+  _6420_/CLK
+  _6421_/CLK
+  _6422_/CLK
+  _6423_/CLK
+  _6424_/CLK
+  _6425_/CLK
+  _6426_/CLK
+  _6427_/CLK
+  _6428_/CLK
+  _6429_/CLK
+  _6430_/CLK
+  _6431_/CLK
+  _6432_/CLK
+  _6433_/CLK
+  _6434_/CLK
+  _6435_/CLK
+  _6436_/CLK
+  _6437_/CLK
+  _6438_/CLK
+  _6439_/CLK
+  _6440_/CLK
+  _6441_/CLK
+  _6442_/CLK
+  _6443_/CLK
+  _6444_/CLK
+  _6445_/CLK
+  _6446_/CLK
+  _6447_/CLK
+  _6448_/CLK
+  _6449_/CLK
+  _6450_/CLK
+  _6451_/CLK
+  _6452_/CLK
+  _6453_/CLK
+  _6454_/CLK
+  _6455_/CLK
+  _6456_/CLK
+  _6457_/CLK
+  _6458_/CLK
+  _6459_/CLK
+  _6461_/CLK
+  _6484_/CLK
+  _6485_/CLK
+  _6486_/CLK
+  _6487_/CLK
+  _6488_/CLK
+  _6489_/CLK
+  _6490_/CLK
+  _6491_/CLK
+  _6492_/CLK
+  _6493_/CLK
+  _6494_/CLK
+  _6495_/CLK
+  _6496_/CLK
+  _6497_/CLK
+  _6498_/CLK
+  _6499_/CLK
+  _6500_/CLK
+  _6501_/CLK
+  _6502_/CLK
+  _6503_/CLK
+  _6504_/CLK
+Warning: There are 373 unconstrained endpoints.
+  io_oeb[0]
+  io_oeb[10]
+  io_oeb[11]
+  io_oeb[12]
+  io_oeb[13]
+  io_oeb[14]
+  io_oeb[15]
+  io_oeb[16]
+  io_oeb[17]
+  io_oeb[18]
+  io_oeb[19]
+  io_oeb[1]
+  io_oeb[20]
+  io_oeb[21]
+  io_oeb[22]
+  io_oeb[23]
+  io_oeb[24]
+  io_oeb[25]
+  io_oeb[26]
+  io_oeb[27]
+  io_oeb[28]
+  io_oeb[29]
+  io_oeb[2]
+  io_oeb[30]
+  io_oeb[31]
+  io_oeb[32]
+  io_oeb[33]
+  io_oeb[34]
+  io_oeb[35]
+  io_oeb[36]
+  io_oeb[37]
+  io_oeb[3]
+  io_oeb[4]
+  io_oeb[5]
+  io_oeb[6]
+  io_oeb[7]
+  io_oeb[8]
+  io_oeb[9]
+  io_out[0]
+  io_out[10]
+  io_out[11]
+  io_out[12]
+  io_out[13]
+  io_out[14]
+  io_out[15]
+  io_out[16]
+  io_out[17]
+  io_out[18]
+  io_out[19]
+  io_out[1]
+  io_out[20]
+  io_out[21]
+  io_out[22]
+  io_out[23]
+  io_out[24]
+  io_out[25]
+  io_out[26]
+  io_out[27]
+  io_out[28]
+  io_out[29]
+  io_out[2]
+  io_out[30]
+  io_out[31]
+  io_out[32]
+  io_out[33]
+  io_out[34]
+  io_out[35]
+  io_out[36]
+  io_out[37]
+  io_out[3]
+  io_out[4]
+  io_out[5]
+  io_out[6]
+  io_out[7]
+  io_out[8]
+  io_out[9]
+  irq[0]
+  irq[1]
+  irq[2]
+  la_data_out[0]
+  la_data_out[100]
+  la_data_out[101]
+  la_data_out[102]
+  la_data_out[103]
+  la_data_out[104]
+  la_data_out[105]
+  la_data_out[106]
+  la_data_out[107]
+  la_data_out[108]
+  la_data_out[109]
+  la_data_out[10]
+  la_data_out[110]
+  la_data_out[111]
+  la_data_out[112]
+  la_data_out[113]
+  la_data_out[114]
+  la_data_out[115]
+  la_data_out[116]
+  la_data_out[117]
+  la_data_out[118]
+  la_data_out[119]
+  la_data_out[11]
+  la_data_out[120]
+  la_data_out[121]
+  la_data_out[122]
+  la_data_out[123]
+  la_data_out[124]
+  la_data_out[125]
+  la_data_out[126]
+  la_data_out[127]
+  la_data_out[12]
+  la_data_out[13]
+  la_data_out[14]
+  la_data_out[15]
+  la_data_out[16]
+  la_data_out[17]
+  la_data_out[18]
+  la_data_out[19]
+  la_data_out[1]
+  la_data_out[20]
+  la_data_out[21]
+  la_data_out[22]
+  la_data_out[23]
+  la_data_out[24]
+  la_data_out[25]
+  la_data_out[26]
+  la_data_out[27]
+  la_data_out[28]
+  la_data_out[29]
+  la_data_out[2]
+  la_data_out[30]
+  la_data_out[31]
+  la_data_out[32]
+  la_data_out[33]
+  la_data_out[34]
+  la_data_out[35]
+  la_data_out[36]
+  la_data_out[37]
+  la_data_out[38]
+  la_data_out[39]
+  la_data_out[3]
+  la_data_out[40]
+  la_data_out[41]
+  la_data_out[42]
+  la_data_out[43]
+  la_data_out[44]
+  la_data_out[45]
+  la_data_out[46]
+  la_data_out[47]
+  la_data_out[48]
+  la_data_out[49]
+  la_data_out[4]
+  la_data_out[50]
+  la_data_out[51]
+  la_data_out[52]
+  la_data_out[53]
+  la_data_out[54]
+  la_data_out[55]
+  la_data_out[56]
+  la_data_out[57]
+  la_data_out[58]
+  la_data_out[59]
+  la_data_out[5]
+  la_data_out[60]
+  la_data_out[61]
+  la_data_out[62]
+  la_data_out[63]
+  la_data_out[64]
+  la_data_out[65]
+  la_data_out[66]
+  la_data_out[67]
+  la_data_out[68]
+  la_data_out[69]
+  la_data_out[6]
+  la_data_out[70]
+  la_data_out[71]
+  la_data_out[72]
+  la_data_out[73]
+  la_data_out[74]
+  la_data_out[75]
+  la_data_out[76]
+  la_data_out[77]
+  la_data_out[78]
+  la_data_out[79]
+  la_data_out[7]
+  la_data_out[80]
+  la_data_out[81]
+  la_data_out[82]
+  la_data_out[83]
+  la_data_out[84]
+  la_data_out[85]
+  la_data_out[86]
+  la_data_out[87]
+  la_data_out[88]
+  la_data_out[89]
+  la_data_out[8]
+  la_data_out[90]
+  la_data_out[91]
+  la_data_out[92]
+  la_data_out[93]
+  la_data_out[94]
+  la_data_out[95]
+  la_data_out[96]
+  la_data_out[97]
+  la_data_out[98]
+  la_data_out[99]
+  la_data_out[9]
+  vccd1
+  vssd1
+  wbs_dat_o[16]
+  wbs_dat_o[17]
+  wbs_dat_o[18]
+  wbs_dat_o[19]
+  wbs_dat_o[20]
+  wbs_dat_o[21]
+  wbs_dat_o[22]
+  wbs_dat_o[23]
+  wbs_dat_o[24]
+  wbs_dat_o[25]
+  wbs_dat_o[26]
+  wbs_dat_o[27]
+  wbs_dat_o[28]
+  wbs_dat_o[29]
+  wbs_dat_o[30]
+  wbs_dat_o[31]
+  _6302_/D
+  _6303_/D
+  _6304_/D
+  _6337_/D
+  _6338_/D
+  _6339_/D
+  _6340_/D
+  _6341_/D
+  _6342_/D
+  _6343_/D
+  _6344_/D
+  _6345_/D
+  _6346_/D
+  _6347_/D
+  _6348_/D
+  _6349_/D
+  _6350_/D
+  _6351_/D
+  _6352_/D
+  _6353_/D
+  _6354_/D
+  _6355_/D
+  _6356_/D
+  _6357_/D
+  _6358_/D
+  _6359_/D
+  _6360_/D
+  _6361_/D
+  _6362_/D
+  _6363_/D
+  _6364_/D
+  _6365_/D
+  _6366_/D
+  _6367_/D
+  _6368_/D
+  _6369_/D
+  _6370_/D
+  _6371_/D
+  _6372_/D
+  _6373_/D
+  _6374_/D
+  _6375_/D
+  _6376_/D
+  _6377_/D
+  _6378_/D
+  _6379_/D
+  _6380_/D
+  _6381_/D
+  _6382_/D
+  _6383_/D
+  _6384_/D
+  _6385_/D
+  _6386_/D
+  _6387_/D
+  _6388_/D
+  _6389_/D
+  _6390_/D
+  _6391_/D
+  _6392_/D
+  _6393_/D
+  _6394_/D
+  _6395_/D
+  _6396_/D
+  _6397_/D
+  _6398_/D
+  _6399_/D
+  _6400_/D
+  _6401_/D
+  _6402_/D
+  _6403_/D
+  _6404_/D
+  _6405_/D
+  _6406_/D
+  _6407_/D
+  _6408_/D
+  _6409_/D
+  _6410_/D
+  _6411_/D
+  _6412_/D
+  _6413_/D
+  _6414_/D
+  _6415_/D
+  _6416_/D
+  _6417_/D
+  _6418_/D
+  _6419_/D
+  _6420_/D
+  _6421_/D
+  _6422_/D
+  _6423_/D
+  _6424_/D
+  _6425_/D
+  _6426_/D
+  _6427_/D
+  _6428_/D
+  _6429_/D
+  _6430_/D
+  _6431_/D
+  _6432_/D
+  _6433_/D
+  _6434_/D
+  _6435_/D
+  _6436_/D
+  _6437_/D
+  _6438_/D
+  _6439_/D
+  _6440_/D
+  _6441_/D
+  _6442_/D
+  _6443_/D
+  _6444_/D
+  _6445_/D
+  _6446_/D
+  _6447_/D
+  _6448_/D
+  _6449_/D
+  _6450_/D
+  _6451_/D
+  _6452_/D
+  _6453_/D
+  _6454_/D
+  _6455_/D
+  _6456_/D
+  _6457_/D
+  _6458_/D
+  _6459_/D
+  _6461_/D
+  _6484_/D
+  _6485_/D
+  _6486_/D
+  _6487_/D
+  _6488_/D
+  _6489_/D
+  _6490_/D
+  _6491_/D
+  _6492_/D
+  _6493_/D
+  _6494_/D
+  _6495_/D
+  _6496_/D
+  _6497_/D
+  _6498_/D
+  _6499_/D
+  _6500_/D
+  _6501_/D
+  _6502_/D
+  _6503_/D
+  _6504_/D

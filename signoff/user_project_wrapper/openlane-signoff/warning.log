@@ -1,9 +1,22 @@
-5 Lint warnings found.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-Cell 'user_proj_example' has (286) input pin(s) without antenna gate information. They might not be connected to a gate.
-Cell 'user_proj_example' has (131) output pin(s) without antenna diffusion information. They might not be driven.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+2 Lint warnings found.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+Cell 'user_proj_temp_sensor' has (2) inout pin(s) without anetnna gate information not antenna diffusion information. They might be disconnected.
+Cell 'user_proj_temp_sensor' has (342) input pin(s) without antenna gate information. They might not be connected to a gate.
+Cell 'user_proj_temp_sensor' has (147) output pin(s) without antenna diffusion information. They might not be driven.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [PDN-0239] Core ring shape falls outside the die bounds.
 Bterm vssa2 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vdda2 is declared as a 'POWER' pin. It will be ignored.
@@ -13,18 +26,42 @@ Bterm vssd2 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vccd2 is declared as a 'POWER' pin. It will be ignored.
 Bterm vssd1 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vccd1 is declared as a 'POWER' pin. It will be ignored.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 All instances are FIXED/FIRM.
 No need to perform global placement.
 Skipping…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0097] No global routing found for nets.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0097] No global routing found for nets.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0097] No global routing found for nets.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0036] Pin analog_io[0] is outside die area.
 [GRT-0036] Pin analog_io[10] is outside die area.
 [GRT-0036] Pin analog_io[11] is outside die area.
@@ -762,103 +799,6 @@ Skipping…
 [GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
@@ -958,147 +898,6 @@ Skipping…
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
@@ -1195,147 +994,6 @@ Skipping…
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
@@ -1432,96 +1090,6 @@ Skipping…
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
@@ -1662,10 +1230,262 @@ Skipping…
 [GRT-0041] Net vssa1 has wires/vias outside die area.
 [GRT-0041] Net vssa1 has wires/vias outside die area.
 [GRT-0041] Net vssa1 has wires/vias outside die area.
-[GRT-0041] message limit reached, this message will no longer print
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
@@ -1676,14 +1496,35 @@ Skipping…
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+[RCX-0111] Net 424 la_oenb[121] has a loop at x=1048800 y=1401140 , on iterm mprj/la_oenb[121].
+[RCX-0111] Net 424 la_oenb[121] has a loop at x=1048800 y=1401140 , on iterm mprj/la_oenb[121].
+[RCX-0111] Net 424 la_oenb[121] has a loop at x=1048800 y=1401140 , on iterm mprj/la_oenb[121].
 Cell 'user_project_wrapper' has (29) inout pin(s) without anetnna gate information not antenna diffusion information. They might be disconnected.
-Cell 'user_project_wrapper' has (309) input pin(s) without antenna gate information. They might not be connected to a gate.
-Cell 'user_project_wrapper' has (175) output pin(s) without antenna diffusion information. They might not be driven.
+Cell 'user_project_wrapper' has (343) input pin(s) without antenna gate information. They might not be connected to a gate.
+Cell 'user_project_wrapper' has (147) output pin(s) without antenna diffusion information. They might not be driven.
 Max Slew violations found in the following corners:
+* max_ff_n40C_1v95
 * max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ff_n40C_1v95
+* min_ss_100C_1v60
+* min_tt_025C_1v80
+* nom_ff_n40C_1v95
 * nom_ss_100C_1v60
+* nom_tt_025C_1v80
 Max Cap violations found in the following corners:
+* max_ff_n40C_1v95
 * max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ff_n40C_1v95
+* min_ss_100C_1v60
+* min_tt_025C_1v80
+* nom_ff_n40C_1v95
 * nom_ss_100C_1v60
+* nom_tt_025C_1v80

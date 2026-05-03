@@ -4,56 +4,65 @@
         "dir::../../verilog/rtl/defines.v",
         "dir::../../verilog/rtl/user_project_wrapper.v"
     ],
+
+    "VERILOG_FILES_BLACKBOX": "dir::../../verilog/gl/user_proj_temp_sensor.v",
+
     "PNR_SDC_FILE": "dir::signoff.sdc",
     
-    "//": "Hardening strategy variables (this is for 1-Macro-First Hardening). Visit https://docs.google.com/document/d/1pf-wbpgjeNEM-1TcvX2OJTkHjqH_C9p-LURCASS0Zo8 for more info",
+    "//": "Hardening strategy variables (this is for 1-Macro-First Hardening).",
     "SYNTH_ELABORATE_ONLY": true,
     "RUN_POST_GPL_DESIGN_REPAIR": false,
     "RUN_POST_CTS_RESIZER_TIMING": false,
     "DESIGN_REPAIR_BUFFER_INPUT_PORTS": false,
-    "FP_PDN_ENABLE_RAILS": false,
-    "RUN_ANTENNA_REPAIR": false,
+    "FP_PDN_ENABLE_RAILS": true,
+    "RUN_ANTENNA_REPAIR": true,
     "RUN_FILL_INSERTION": false,
     "RUN_TAP_ENDCAP_INSERTION": false,
     "RUN_CTS": false,
     "RUN_IRDROP_REPORT": false,
     "ERROR_ON_SYNTH_CHECKS": false,
 
+    "DIODE_INSERTION_STRATEGY": 0,
+    "RUN_HEURISTIC_DIODE_INSERTION": false,
+    "RT_MAX_LAYER": "met4",
+    "GRT_ANTENNA_ITERS": 20,
+    "GRT_ANTENNA_MARGIN": 20,
+
     "//": "Macros configurations",
     "MACROS": {
-        "user_proj_example": {
+        "user_proj_temp_sensor": {
             "gds": [
-                "dir::../../gds/user_proj_example.gds"
+                "dir::../../gds/user_proj_temp_sensor.gds"
             ],
             "lef": [
-                "dir::../../lef/user_proj_example.lef"
+                "dir::../../lef/user_proj_temp_sensor.lef"
             ],
             "instances": {
                 "mprj": {
-                    "location": [60, 15],
+                    "location": [250, 1400],
                     "orientation": "N"
                 }
             },
             "nl": [
-                "dir::../../verilog/gl/user_proj_example.v"
+                "dir::../../verilog/gl/user_proj_temp_sensor.v"
             ],
             "spef": {
                 "min_*": [
-                    "dir::../../spef/multicorner/user_proj_example.min.spef"
+                    "dir::../../spef/multicorner/user_proj_temp_sensor.min.spef"
                 ],
                 "nom_*": [
-                    "dir::../../spef/multicorner/user_proj_example.nom.spef"
+                    "dir::../../spef/multicorner/user_proj_temp_sensor.nom.spef"
                 ],
                 "max_*": [
-                    "dir::../../spef/multicorner/user_proj_example.max.spef"
+                    "dir::../../spef/multicorner/user_proj_temp_sensor.max.spef"
                 ]
             },
             "lib": {
-                "*": "dir::../../lib/user_proj_example.lib"
+                "*": "dir::../../lib/user_proj_temp_sensor.lib"
             }
         }
     },
-    "PDN_MACRO_CONNECTIONS": ["mprj vccd2 vssd2 vccd1 vssd1"],
+    "PDN_MACRO_CONNECTIONS": ["mprj vccd1 vssd1 proxyvccd1 proxyvssd1"],
 
     "//": "PDN configurations",
     "FP_PDN_VOFFSET": 5,
@@ -67,6 +76,7 @@
     "ERROR_ON_PDN_VIOLATIONS": false,
 
     "//": "Magic variables",
+    "RUN_MAGIC_DRC" : true,
     "MAGIC_DRC_USE_GDS": true,
 
     "DRT_THREADS": 1,
@@ -99,7 +109,7 @@
     "CLOCK_PORT": "wb_clk_i",
     "SIGNOFF_SDC_FILE": "dir::signoff.sdc",
     "MAGIC_DEF_LABELS": false,
-    "CLOCK_PERIOD": 25,
+    "CLOCK_PERIOD": 100,
     "MAGIC_ZEROIZE_ORIGIN": false,
     "meta": {
         "version": 2

@@ -1,0 +1,26 @@
+{
+    "DESIGN_NAME": "user_proj_temp_sensor",
+    "VERILOG_FILES": [
+        "dir::src/user_proj_temp_sensor.v",
+        "dir::src/temp_reader.v",
+        "dir::src/temp_filter.v",
+        "dir::src/temp_conversion.v",
+        "dir::src/sar_adc.v",
+        "dir::src/cal_regs.v",
+        "dir::src/uart_tx.v"
+    ],
+    "CLOCK_PORT": "wb_clk_i",
+    "CLOCK_PERIOD": 100.0,
+    "DESIGN_IS_CORE": 0,
+
+    "FP_SIZING": "absolute",
+    "DIE_AREA": "0 0 800 800",
+
+    "SYNTH_DEFINES": ["USE_POWER_PINS"],
+    "VERILOG_POWER_DEFINE": "USE_POWER_PINS",
+    
+    "RUN_ANTENNA_REPAIR": true,
+    "GRT_ANTENNA_ITERS": 20,
+    "GRT_ANTENNA_MARGIN": 20,
+    "DIODE_INSERTION_STRATEGY": 3
+}

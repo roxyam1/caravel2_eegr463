@@ -1,0 +1,110 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _398_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  2.000000    2.000000 v input external delay
+     1    0.003740    0.006098    0.003166    2.003166 v reset (in)
+                                                         reset (net)
+                      0.006104    0.000000    2.003166 v input2/A (sky130_fd_sc_hd__buf_2)
+     9    0.039099    0.071173    0.111579    2.114745 v input2/X (sky130_fd_sc_hd__buf_2)
+                                                         net2 (net)
+                      0.071868    0.005724    2.120469 v _225_/A (sky130_fd_sc_hd__or2_1)
+     3    0.010327    0.056110    0.173135    2.293604 v _225_/X (sky130_fd_sc_hd__or2_1)
+                                                         _091_ (net)
+                      0.056114    0.000520    2.294123 v fanout26/A (sky130_fd_sc_hd__clkbuf_2)
+    10    0.035545    0.095445    0.138329    2.432452 v fanout26/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net26 (net)
+                      0.095470    0.001510    2.433962 v _227_/B (sky130_fd_sc_hd__or2_1)
+     5    0.018520    0.080363    0.194331    2.628293 v _227_/X (sky130_fd_sc_hd__or2_1)
+                                                         _093_ (net)
+                      0.080364    0.000488    2.628782 v _228_/B1_N (sky130_fd_sc_hd__o21ba_1)
+     1    0.003554    0.036928    0.141496    2.770278 ^ _228_/X (sky130_fd_sc_hd__o21ba_1)
+                                                         _094_ (net)
+                      0.036929    0.000239    2.770517 ^ _229_/B2 (sky130_fd_sc_hd__a22o_1)
+     1    0.002425    0.029873    0.065507    2.836024 ^ _229_/X (sky130_fd_sc_hd__a22o_1)
+                                                         _006_ (net)
+                      0.029873    0.000161    2.836185 ^ hold6/A (sky130_fd_sc_hd__dlygate4sd3_1)
+     1    0.002786    0.037193    0.370403    3.206588 ^ hold6/X (sky130_fd_sc_hd__dlygate4sd3_1)
+                                                         net36 (net)
+                      0.037193    0.000193    3.206780 ^ _398_/D (sky130_fd_sc_hd__dfxtp_1)
+                                              3.206780   data arrival time
+
+                                 10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock source latency
+     1    0.017993    0.065080    0.044598   10.044599 ^ clk (in)
+                                                         clk (net)
+                      0.065102    0.000000   10.044599 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     8    0.086831    0.079397    0.130425   10.175023 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.079638    0.003515   10.178538 ^ clkbuf_3_3__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    11    0.035374    0.042168    0.107383   10.285922 ^ clkbuf_3_3__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_3_3__leaf_clk (net)
+                      0.042255    0.001640   10.287562 ^ _398_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                 -0.250000   10.037562   clock uncertainty
+                                  0.000000   10.037562   clock reconvergence pessimism
+                                 -0.029152   10.008410   library setup time
+                                             10.008410   data required time
+---------------------------------------------------------------------------------------------
+                                             10.008410   data required time
+                                             -3.206780   data arrival time
+---------------------------------------------------------------------------------------------
+                                              6.801630   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_3_2__f_clk/X                      10     11        (VIOLATED)
+clkbuf_3_3__f_clk/X                      10     11        (VIOLATED)
+clkbuf_3_7__f_clk/X                      10     11        (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 6 unannotated drivers.
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ clkload3/X
+ clkload4/Y
+ clkload5/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 3
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

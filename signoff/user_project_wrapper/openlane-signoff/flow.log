@@ -1,88 +1,101 @@
 Starting…
-Running 'Verilator.Lint' at 'user_project_wrapper/runs/25_11_11_05_00/01-verilator-lint'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/01-verilator-lint/verilator-lint.log'[/repr.filename]…
-Running 'Checker.LintTimingConstructs' at 'user_project_wrapper/runs/25_11_11_05_00/02-checker-linttimingconstructs'…
+Running 'Verilator.Lint' at 'user_project_wrapper/runs/26_05_01_21_48/01-verilator-lint'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/01-verilator-lint/verilator-lint.log'[/repr.filename]…
+Running 'Checker.LintTimingConstructs' at 'user_project_wrapper/runs/26_05_01_21_48/02-checker-linttimingconstructs'…
 Check for Lint Timing Errors clear.
-Running 'Checker.LintErrors' at 'user_project_wrapper/runs/25_11_11_05_00/03-checker-linterrors'…
+Running 'Checker.LintErrors' at 'user_project_wrapper/runs/26_05_01_21_48/03-checker-linterrors'…
 Check for Lint errors clear.
-Running 'Checker.LintWarnings' at 'user_project_wrapper/runs/25_11_11_05_00/04-checker-lintwarnings'…
-5 Lint warnings found.
-Running 'Yosys.JsonHeader' at 'user_project_wrapper/runs/25_11_11_05_00/05-yosys-jsonheader'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/05-yosys-jsonheader/yosys-jsonheader.log'[/repr.filename]…
-Running 'Yosys.Synthesis' at 'user_project_wrapper/runs/25_11_11_05_00/06-yosys-synthesis'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/06-yosys-synthesis/yosys-synthesis.log'[/repr.filename]…
+Running 'Checker.LintWarnings' at 'user_project_wrapper/runs/26_05_01_21_48/04-checker-lintwarnings'…
+2 Lint warnings found.
+Running 'Yosys.JsonHeader' at 'user_project_wrapper/runs/26_05_01_21_48/05-yosys-jsonheader'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/05-yosys-jsonheader/yosys-jsonheader.log'[/repr.filename]…
+Running 'Yosys.Synthesis' at 'user_project_wrapper/runs/26_05_01_21_48/06-yosys-synthesis'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/06-yosys-synthesis/yosys-synthesis.log'[/repr.filename]…
 Parsing synthesis checks…
-Running 'Checker.YosysUnmappedCells' at 'user_project_wrapper/runs/25_11_11_05_00/07-checker-yosysunmappedcells'…
+Running 'Checker.YosysUnmappedCells' at 'user_project_wrapper/runs/26_05_01_21_48/07-checker-yosysunmappedcells'…
 Check for Unmapped Yosys instances clear.
-Running 'Checker.YosysSynthChecks' at 'user_project_wrapper/runs/25_11_11_05_00/08-checker-yosyssynthchecks'…
+Running 'Checker.YosysSynthChecks' at 'user_project_wrapper/runs/26_05_01_21_48/08-checker-yosyssynthchecks'…
 Check for Yosys check errors clear.
-Running 'Checker.NetlistAssignStatements' at 'user_project_wrapper/runs/25_11_11_05_00/09-checker-netlistassignstatements'…
-Running 'OpenROAD.CheckSDCFiles' at 'user_project_wrapper/runs/25_11_11_05_00/10-openroad-checksdcfiles'…
-Running 'OpenROAD.CheckMacroInstances' at 'user_project_wrapper/runs/25_11_11_05_00/11-openroad-checkmacroinstances'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/11-openroad-checkmacroinstances/openroad-checkmacroinstances.log'[/repr.filename]…
-Running 'OpenROAD.STAPrePNR' at 'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr'…
+Running 'Checker.NetlistAssignStatements' at 'user_project_wrapper/runs/26_05_01_21_48/09-checker-netlistassignstatements'…
+Running 'OpenROAD.CheckSDCFiles' at 'user_project_wrapper/runs/26_05_01_21_48/10-openroad-checksdcfiles'…
+Running 'OpenROAD.CheckMacroInstances' at 'user_project_wrapper/runs/26_05_01_21_48/11-openroad-checkmacroinstances'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/11-openroad-checkmacroinstances/openroad-checkmacroinstances.log'[/repr.filename]…
+Running 'OpenROAD.STAPrePNR' at 'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr'…
 Starting STA for the nom_tt_025C_1v80 timing corner…
 Starting STA for the nom_ss_100C_1v60 timing corner…
 Starting STA for the nom_ff_n40C_1v95 timing corner…
 Starting STA for the min_tt_025C_1v80 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/nom_tt_025C_1v80/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/nom_ss_100C_1v60/sta.log'[/repr.filename]…
 Starting STA for the min_ss_100C_1v60 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/nom_ff_n40C_1v95/sta.log'[/repr.filename]…
 Starting STA for the min_ff_n40C_1v95 timing corner…
 Starting STA for the max_tt_025C_1v80 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/min_tt_025C_1v80/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/nom_tt_025C_1v80/sta.log'[/repr.filename]…
 Starting STA for the max_ss_100C_1v60 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/min_ss_100C_1v60/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/min_ff_n40C_1v95/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/max_tt_025C_1v80/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/max_ss_100C_1v60/sta.log'[/repr.filename]…
-Finished STA for the max_ss_100C_1v60 timing corner.
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/nom_ss_100C_1v60/sta.log'[/repr.filename]…
 Starting STA for the max_ff_n40C_1v95 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/12-openroad-staprepnr/max_ff_n40C_1v95/sta.log'[/repr.filename]…
-Finished STA for the nom_tt_025C_1v80 timing corner.
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/nom_ff_n40C_1v95/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/min_tt_025C_1v80/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/min_ss_100C_1v60/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/min_ff_n40C_1v95/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/max_tt_025C_1v80/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/max_ss_100C_1v60/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/12-openroad-staprepnr/max_ff_n40C_1v95/sta.log'[/repr.filename]…
 Finished STA for the min_ss_100C_1v60 timing corner.
-Finished STA for the max_tt_025C_1v80 timing corner.
-Finished STA for the min_tt_025C_1v80 timing corner.
 Finished STA for the nom_ff_n40C_1v95 timing corner.
+Finished STA for the nom_tt_025C_1v80 timing corner.
 Finished STA for the nom_ss_100C_1v60 timing corner.
-Finished STA for the min_ff_n40C_1v95 timing corner.
+Finished STA for the max_ss_100C_1v60 timing corner.
+Finished STA for the min_tt_025C_1v80 timing corner.
+Finished STA for the max_tt_025C_1v80 timing corner.
 Finished STA for the max_ff_n40C_1v95 timing corner.
-Running 'OpenROAD.Floorplan' at 'user_project_wrapper/runs/25_11_11_05_00/13-openroad-floorplan'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/13-openroad-floorplan/openroad-floorplan.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-Running 'Odb.CheckMacroAntennaProperties' at 'user_project_wrapper/runs/25_11_11_05_00/14-odb-checkmacroantennaproperties'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/14-odb-checkmacroantennaproperties/odb-checkmacroantennaproperties.log'[/repr.filename]…
-Cell 'user_proj_example' has (286) input pin(s) without antenna gate information. They might not be connected to a gate.
-Cell 'user_proj_example' has (131) output pin(s) without antenna diffusion information. They might not be driven.
-Running 'Odb.SetPowerConnections' at 'user_project_wrapper/runs/25_11_11_05_00/15-odb-setpowerconnections'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/15-odb-setpowerconnections/odb-setpowerconnections.log'[/repr.filename]…
-Running 'Odb.ManualMacroPlacement' at 'user_project_wrapper/runs/25_11_11_05_00/16-odb-manualmacroplacement'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/16-odb-manualmacroplacement/odb-manualmacroplacement.log'[/repr.filename]…
-Running 'OpenROAD.CutRows' at 'user_project_wrapper/runs/25_11_11_05_00/17-openroad-cutrows'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/17-openroad-cutrows/openroad-cutrows.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Finished STA for the min_ff_n40C_1v95 timing corner.
+Running 'OpenROAD.Floorplan' at 'user_project_wrapper/runs/26_05_01_21_48/13-openroad-floorplan'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/13-openroad-floorplan/openroad-floorplan.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+Running 'Odb.CheckMacroAntennaProperties' at 'user_project_wrapper/runs/26_05_01_21_48/14-odb-checkmacroantennaproperties'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/14-odb-checkmacroantennaproperties/odb-checkmacroantennaproperties.log'[/repr.filename]…
+Cell 'user_proj_temp_sensor' has (2) inout pin(s) without anetnna gate information not antenna diffusion information. They might be disconnected.
+Cell 'user_proj_temp_sensor' has (342) input pin(s) without antenna gate information. They might not be connected to a gate.
+Cell 'user_proj_temp_sensor' has (147) output pin(s) without antenna diffusion information. They might not be driven.
+Running 'Odb.SetPowerConnections' at 'user_project_wrapper/runs/26_05_01_21_48/15-odb-setpowerconnections'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/15-odb-setpowerconnections/odb-setpowerconnections.log'[/repr.filename]…
+Running 'Odb.ManualMacroPlacement' at 'user_project_wrapper/runs/26_05_01_21_48/16-odb-manualmacroplacement'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/16-odb-manualmacroplacement/odb-manualmacroplacement.log'[/repr.filename]…
+Running 'OpenROAD.CutRows' at 'user_project_wrapper/runs/26_05_01_21_48/17-openroad-cutrows'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/17-openroad-cutrows/openroad-cutrows.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 Gating variable for step 'OpenROAD.TapEndcapInsertion' set to 'False'- the step will be skipped.
 Skipping step 'Tap/Decap Insertion'…
-Running 'Odb.AddPDNObstructions' at 'user_project_wrapper/runs/25_11_11_05_00/18-odb-addpdnobstructions'…
+Running 'Odb.AddPDNObstructions' at 'user_project_wrapper/runs/26_05_01_21_48/18-odb-addpdnobstructions'…
 'PDN_OBSTRUCTIONS' is not defined. Skipping 'Odb.AddPDNObstructions'…
-Running 'OpenROAD.GeneratePDN' at 'user_project_wrapper/runs/25_11_11_05_00/19-openroad-generatepdn'…
-'FP_PDN_CFG' not explicitly set, setting it to /nix/store/pqxyc4xmydcs5adig47yyc29r3svp5nx-python3-3.11.9-env/lib/python3.11/site-packages/librelane/scripts/openroad/common/pdn_cfg.tcl…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/19-openroad-generatepdn/openroad-generatepdn.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.GeneratePDN' at 'user_project_wrapper/runs/26_05_01_21_48/19-openroad-generatepdn'…
+'FP_PDN_CFG' not explicitly set, setting it to /nix/store/iah2c26wzpgdvqc1jv2xxg55xq5km74d-python3-3.11.9-env/lib/python3.11/site-packages/librelane/scripts/openroad/common/pdn_cfg.tcl…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/19-openroad-generatepdn/openroad-generatepdn.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [PDN-0239] Core ring shape falls outside the die bounds.
-Running 'Odb.RemovePDNObstructions' at 'user_project_wrapper/runs/25_11_11_05_00/20-odb-removepdnobstructions'…
+Running 'Odb.RemovePDNObstructions' at 'user_project_wrapper/runs/26_05_01_21_48/20-odb-removepdnobstructions'…
 'PDN_OBSTRUCTIONS' is not defined. Skipping 'Odb.RemovePDNObstructions'…
-Running 'Odb.AddRoutingObstructions' at 'user_project_wrapper/runs/25_11_11_05_00/21-odb-addroutingobstructions'…
+Running 'Odb.AddRoutingObstructions' at 'user_project_wrapper/runs/26_05_01_21_48/21-odb-addroutingobstructions'…
 'ROUTING_OBSTRUCTIONS' is not defined. Skipping 'Odb.AddRoutingObstructions'…
-Running 'OpenROAD.GlobalPlacementSkipIO' at 'user_project_wrapper/runs/25_11_11_05_00/22-openroad-globalplacementskipio'…
-I/O pins were loaded from /home/marwan/caravel_user_project/openlane/user_project_wrapper/fixed_dont_change/user_project_wrapper.def. Skipping the first global placement iteration…
-Running 'OpenROAD.IOPlacement' at 'user_project_wrapper/runs/25_11_11_05_00/23-openroad-ioplacement'…
-I/O pins were loaded from /home/marwan/caravel_user_project/openlane/user_project_wrapper/fixed_dont_change/user_project_wrapper.def. Skipping OpenROAD.IOPlacement…
-Running 'Odb.CustomIOPlacement' at 'user_project_wrapper/runs/25_11_11_05_00/24-odb-customioplacement'…
+Running 'OpenROAD.GlobalPlacementSkipIO' at 'user_project_wrapper/runs/26_05_01_21_48/22-openroad-globalplacementskipio'…
+I/O pins were loaded from /mnt/c/Users/mvcoo/caravel2_eegr463/openlane/user_project_wrapper/fixed_dont_change/user_project_wrapper.def. Skipping the first global placement iteration…
+Running 'OpenROAD.IOPlacement' at 'user_project_wrapper/runs/26_05_01_21_48/23-openroad-ioplacement'…
+I/O pins were loaded from /mnt/c/Users/mvcoo/caravel2_eegr463/openlane/user_project_wrapper/fixed_dont_change/user_project_wrapper.def. Skipping OpenROAD.IOPlacement…
+Running 'Odb.CustomIOPlacement' at 'user_project_wrapper/runs/26_05_01_21_48/24-odb-customioplacement'…
 No custom floorplan file configured, skipping…
-Running 'Odb.ApplyDEFTemplate' at 'user_project_wrapper/runs/25_11_11_05_00/25-odb-applydeftemplate'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/25-odb-applydeftemplate/odb-applydeftemplate.log'[/repr.filename]…
+Running 'Odb.ApplyDEFTemplate' at 'user_project_wrapper/runs/26_05_01_21_48/25-odb-applydeftemplate'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/25-odb-applydeftemplate/odb-applydeftemplate.log'[/repr.filename]…
 Bterm vssa2 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vdda2 is declared as a 'POWER' pin. It will be ignored.
 Bterm vssa1 is declared as a 'GROUND' pin. It will be ignored.
@@ -91,43 +104,67 @@ Bterm vssd2 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vccd2 is declared as a 'POWER' pin. It will be ignored.
 Bterm vssd1 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vccd1 is declared as a 'POWER' pin. It will be ignored.
-Running 'OpenROAD.GlobalPlacement' at 'user_project_wrapper/runs/25_11_11_05_00/26-openroad-globalplacement'…
-'PL_TARGET_DENSITY_PCT' not explicitly set, using dynamically calculated target density: 58.437300…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/26-openroad-globalplacement/openroad-globalplacement.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.GlobalPlacement' at 'user_project_wrapper/runs/26_05_01_21_48/26-openroad-globalplacement'…
+'PL_TARGET_DENSITY_PCT' not explicitly set, using dynamically calculated target density: 16.2905600…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/26-openroad-globalplacement/openroad-globalplacement.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 All instances are FIXED/FIRM.
 No need to perform global placement.
 Skipping…
-Running 'Odb.WriteVerilogHeader' at 'user_project_wrapper/runs/25_11_11_05_00/27-odb-writeverilogheader'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/27-odb-writeverilogheader/odb-writeverilogheader.log'[/repr.filename]…
-Running 'Checker.PowerGridViolations' at 'user_project_wrapper/runs/25_11_11_05_00/28-checker-powergridviolations'…
+Running 'Odb.WriteVerilogHeader' at 'user_project_wrapper/runs/26_05_01_21_48/27-odb-writeverilogheader'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/27-odb-writeverilogheader/odb-writeverilogheader.log'[/repr.filename]…
+Running 'Checker.PowerGridViolations' at 'user_project_wrapper/runs/26_05_01_21_48/28-checker-powergridviolations'…
 Check for power grid violations (as reported by OpenROAD PSM- you may ignore these if LVS passes) clear.
-Running 'OpenROAD.STAMidPNR' at 'user_project_wrapper/runs/25_11_11_05_00/29-openroad-stamidpnr'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/29-openroad-stamidpnr/openroad-stamidpnr.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.STAMidPNR' at 'user_project_wrapper/runs/26_05_01_21_48/29-openroad-stamidpnr'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/29-openroad-stamidpnr/openroad-stamidpnr.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0097] No global routing found for nets.
 Gating variable for step 'OpenROAD.RepairDesignPostGPL' set to 'False'- the step will be skipped.
 Skipping step 'Repair Design (Post-Global Placement)'…
-Running 'Odb.ManualGlobalPlacement' at 'user_project_wrapper/runs/25_11_11_05_00/30-odb-manualglobalplacement'…
+Running 'Odb.ManualGlobalPlacement' at 'user_project_wrapper/runs/26_05_01_21_48/30-odb-manualglobalplacement'…
 'MANUAL_GLOBAL_PLACEMENTS' not set, skipping…
-Running 'OpenROAD.DetailedPlacement' at 'user_project_wrapper/runs/25_11_11_05_00/31-openroad-detailedplacement'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/31-openroad-detailedplacement/openroad-detailedplacement.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.DetailedPlacement' at 'user_project_wrapper/runs/26_05_01_21_48/31-openroad-detailedplacement'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/31-openroad-detailedplacement/openroad-detailedplacement.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 Gating variable for step 'OpenROAD.CTS' set to 'False'- the step will be skipped.
 Skipping step 'Clock Tree Synthesis'…
-Running 'OpenROAD.STAMidPNR-1' at 'user_project_wrapper/runs/25_11_11_05_00/32-openroad-stamidpnr-1'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/32-openroad-stamidpnr-1/openroad-stamidpnr-1.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.STAMidPNR-1' at 'user_project_wrapper/runs/26_05_01_21_48/32-openroad-stamidpnr-1'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/32-openroad-stamidpnr-1/openroad-stamidpnr-1.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0097] No global routing found for nets.
 Gating variable for step 'OpenROAD.ResizerTimingPostCTS' set to 'False'- the step will be skipped.
 Skipping step 'Resizer Timing Optimizations (Post-Clock Tree Synthesis)'…
-Running 'OpenROAD.STAMidPNR-2' at 'user_project_wrapper/runs/25_11_11_05_00/33-openroad-stamidpnr-2'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/33-openroad-stamidpnr-2/openroad-stamidpnr-2.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.STAMidPNR-2' at 'user_project_wrapper/runs/26_05_01_21_48/33-openroad-stamidpnr-2'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/33-openroad-stamidpnr-2/openroad-stamidpnr-2.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0097] No global routing found for nets.
-Running 'OpenROAD.GlobalRouting' at 'user_project_wrapper/runs/25_11_11_05_00/34-openroad-globalrouting'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/34-openroad-globalrouting/openroad-globalrouting.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.GlobalRouting' at 'user_project_wrapper/runs/26_05_01_21_48/34-openroad-globalrouting'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/34-openroad-globalrouting/openroad-globalrouting.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [GRT-0036] Pin analog_io[0] is outside die area.
 [GRT-0036] Pin analog_io[10] is outside die area.
 [GRT-0036] Pin analog_io[11] is outside die area.
@@ -865,103 +902,6 @@ Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/3
 [GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
@@ -1061,147 +1001,6 @@ Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/3
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
@@ -1298,147 +1097,6 @@ Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/3
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
@@ -1535,96 +1193,6 @@ Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/3
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
-[GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
@@ -1765,13 +1333,257 @@ Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/3
 [GRT-0041] Net vssa1 has wires/vias outside die area.
 [GRT-0041] Net vssa1 has wires/vias outside die area.
 [GRT-0041] Net vssa1 has wires/vias outside die area.
-[GRT-0041] message limit reached, this message will no longer print
-Running 'OpenROAD.CheckAntennas' at 'user_project_wrapper/runs/25_11_11_05_00/35-openroad-checkantennas'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/35-openroad-checkantennas/openroad-checkantennas.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vssa1 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vdda2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+[GRT-0041] Net vssa2 has wires/vias outside die area.
+Running 'OpenROAD.CheckAntennas' at 'user_project_wrapper/runs/26_05_01_21_48/35-openroad-checkantennas'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/35-openroad-checkantennas/openroad-checkantennas.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 Gating variable for step 'OpenROAD.RepairDesignPostGRT' set to 'False'- the step will be skipped.
 Skipping step 'Repair Design (Post-Global Routing)'…
-Running 'Odb.DiodesOnPorts' at 'user_project_wrapper/runs/25_11_11_05_00/36-odb-diodesonports'…
+Running 'Odb.DiodesOnPorts' at 'user_project_wrapper/runs/26_05_01_21_48/36-odb-diodesonports'…
 'DIODE_ON_PORTS' is set to 'none': skipping…
 Gating variable for step 'Odb.HeuristicDiodeInsertion' set to 'False'- the step will be skipped.
 Skipping step 'Heuristic Diode Insertion'…
@@ -1779,13 +1591,21 @@ Gating variable for step 'OpenROAD.RepairAntennas' set to 'False'- the step will
 Skipping step 'Antenna Repair'…
 Gating variable for step 'OpenROAD.ResizerTimingPostGRT' set to 'False'- the step will be skipped.
 Skipping step 'Resizer Timing Optimizations (Post-Global Routing)'…
-Running 'OpenROAD.STAMidPNR-3' at 'user_project_wrapper/runs/25_11_11_05_00/37-openroad-stamidpnr-3'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/37-openroad-stamidpnr-3/openroad-stamidpnr-3.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-Running 'OpenROAD.DetailedRouting' at 'user_project_wrapper/runs/25_11_11_05_00/38-openroad-detailedrouting'…
-Running TritonRoute with 8 threads…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/38-openroad-detailedrouting/openroad-detailedrouting.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
+Running 'OpenROAD.STAMidPNR-3' at 'user_project_wrapper/runs/26_05_01_21_48/37-openroad-stamidpnr-3'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/37-openroad-stamidpnr-3/openroad-stamidpnr-3.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+Running 'OpenROAD.DetailedRouting' at 'user_project_wrapper/runs/26_05_01_21_48/38-openroad-detailedrouting'…
+Running TritonRoute with 16 threads…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/38-openroad-detailedrouting/openroad-detailedrouting.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
@@ -1796,126 +1616,147 @@ Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/3
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
-Running 'Odb.RemoveRoutingObstructions' at 'user_project_wrapper/runs/25_11_11_05_00/39-odb-removeroutingobstructions'…
+Running 'Odb.RemoveRoutingObstructions' at 'user_project_wrapper/runs/26_05_01_21_48/39-odb-removeroutingobstructions'…
 'ROUTING_OBSTRUCTIONS' is not defined. Skipping 'Odb.RemoveRoutingObstructions'…
-Running 'OpenROAD.CheckAntennas-1' at 'user_project_wrapper/runs/25_11_11_05_00/40-openroad-checkantennas-1'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/40-openroad-checkantennas-1/openroad-checkantennas-1.log'[/repr.filename]…
-[STA-1140] /home/marwan/caravel_user_project/lib/user_proj_example.lib line 1, library user_proj_example already exists.
-Running 'Checker.TrDRC' at 'user_project_wrapper/runs/25_11_11_05_00/41-checker-trdrc'…
+Running 'OpenROAD.CheckAntennas-1' at 'user_project_wrapper/runs/26_05_01_21_48/40-openroad-checkantennas-1'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/40-openroad-checkantennas-1/openroad-checkantennas-1.log'[/repr.filename]…
+[STA-1140] /mnt/c/Users/mvcoo/caravel2_eegr463/lib/user_proj_temp_sensor.lib line 1, library user_proj_temp_sensor already exists.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0471] no valid objects specified for -from.
+[STA-0349] instance 'mprj/*' not found.
+[STA-0473] no valid objects specified for -to.
+Running 'Checker.TrDRC' at 'user_project_wrapper/runs/26_05_01_21_48/41-checker-trdrc'…
 Check for Routing DRC errors clear.
-Running 'Odb.ReportDisconnectedPins' at 'user_project_wrapper/runs/25_11_11_05_00/42-odb-reportdisconnectedpins'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/42-odb-reportdisconnectedpins/odb-reportdisconnectedpins.log'[/repr.filename]…
-Running 'Checker.DisconnectedPins' at 'user_project_wrapper/runs/25_11_11_05_00/43-checker-disconnectedpins'…
+Running 'Odb.ReportDisconnectedPins' at 'user_project_wrapper/runs/26_05_01_21_48/42-odb-reportdisconnectedpins'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/42-odb-reportdisconnectedpins/odb-reportdisconnectedpins.log'[/repr.filename]…
+Running 'Checker.DisconnectedPins' at 'user_project_wrapper/runs/26_05_01_21_48/43-checker-disconnectedpins'…
 Check for critical disconnected pins clear.
-Running 'Odb.ReportWireLength' at 'user_project_wrapper/runs/25_11_11_05_00/44-odb-reportwirelength'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/44-odb-reportwirelength/odb-reportwirelength.log'[/repr.filename]…
-Running 'Checker.WireLength' at 'user_project_wrapper/runs/25_11_11_05_00/45-checker-wirelength'…
+Running 'Odb.ReportWireLength' at 'user_project_wrapper/runs/26_05_01_21_48/44-odb-reportwirelength'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/44-odb-reportwirelength/odb-reportwirelength.log'[/repr.filename]…
+Running 'Checker.WireLength' at 'user_project_wrapper/runs/26_05_01_21_48/45-checker-wirelength'…
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
 Gating variable for step 'OpenROAD.FillInsertion' set to 'False'- the step will be skipped.
 Skipping step 'Fill Insertion'…
-Running 'Odb.CellFrequencyTables' at 'user_project_wrapper/runs/25_11_11_05_00/46-odb-cellfrequencytables'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/46-odb-cellfrequencytables/buffer_list.txt'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/46-odb-cellfrequencytables/odb-cellfrequencytables.log'[/repr.filename]…
-Running 'OpenROAD.RCX' at 'user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx'…
-Running RCX for corners matching nom_* (/home/marwan/caravel_user_project/openlane/user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx/nom/rcx.log)…
-Running RCX for corners matching min_* (/home/marwan/caravel_user_project/openlane/user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx/min/rcx.log)…
-Running RCX for corners matching max_* (/home/marwan/caravel_user_project/openlane/user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx/max/rcx.log)…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx/max/rcx.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx/min/rcx.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/47-openroad-rcx/nom/rcx.log'[/repr.filename]…
+Running 'Odb.CellFrequencyTables' at 'user_project_wrapper/runs/26_05_01_21_48/46-odb-cellfrequencytables'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/46-odb-cellfrequencytables/buffer_list.txt'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/46-odb-cellfrequencytables/odb-cellfrequencytables.log'[/repr.filename]…
+Running 'OpenROAD.RCX' at 'user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx'…
+Running RCX for corners matching nom_* (/mnt/c/Users/mvcoo/caravel2_eegr463/openlane/user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx/nom/rcx.log)…
+Running RCX for corners matching max_* (/mnt/c/Users/mvcoo/caravel2_eegr463/openlane/user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx/max/rcx.log)…
+Running RCX for corners matching min_* (/mnt/c/Users/mvcoo/caravel2_eegr463/openlane/user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx/min/rcx.log)…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx/nom/rcx.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx/max/rcx.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/47-openroad-rcx/min/rcx.log'[/repr.filename]…
+[RCX-0111] Net 424 la_oenb[121] has a loop at x=1048800 y=1401140 , on iterm mprj/la_oenb[121].
+[RCX-0111] Net 424 la_oenb[121] has a loop at x=1048800 y=1401140 , on iterm mprj/la_oenb[121].
+[RCX-0111] Net 424 la_oenb[121] has a loop at x=1048800 y=1401140 , on iterm mprj/la_oenb[121].
 Finished RCX for corners matching nom_*.
-Finished RCX for corners matching min_*.
 Finished RCX for corners matching max_*.
-Running 'OpenROAD.STAPostPNR' at 'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr'…
+Finished RCX for corners matching min_*.
+Running 'OpenROAD.STAPostPNR' at 'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr'…
 Starting STA for the nom_tt_025C_1v80 timing corner…
 Starting STA for the nom_ss_100C_1v60 timing corner…
 Starting STA for the nom_ff_n40C_1v95 timing corner…
 Starting STA for the min_tt_025C_1v80 timing corner…
 Starting STA for the min_ss_100C_1v60 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/nom_tt_025C_1v80/sta.log'[/repr.filename]…
 Starting STA for the min_ff_n40C_1v95 timing corner…
 Starting STA for the max_tt_025C_1v80 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/nom_ss_100C_1v60/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/nom_ff_n40C_1v95/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/nom_tt_025C_1v80/sta.log'[/repr.filename]…
 Starting STA for the max_ss_100C_1v60 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/min_tt_025C_1v80/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/min_ss_100C_1v60/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/min_ff_n40C_1v95/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/max_tt_025C_1v80/sta.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/max_ss_100C_1v60/sta.log'[/repr.filename]…
-Finished STA for the nom_ff_n40C_1v95 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/nom_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
-Finished STA for the min_ss_100C_1v60 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/min_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
-Finished STA for the max_ss_100C_1v60 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/max_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
-Finished STA for the nom_ss_100C_1v60 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/nom_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/nom_ff_n40C_1v95/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/nom_ss_100C_1v60/sta.log'[/repr.filename]…
 Starting STA for the max_ff_n40C_1v95 timing corner…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/max_ff_n40C_1v95/sta.log'[/repr.filename]…
-Finished STA for the min_tt_025C_1v80 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/min_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
-Finished STA for the max_tt_025C_1v80 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/max_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
-Finished STA for the min_ff_n40C_1v95 timing corner.
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/min_tt_025C_1v80/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/min_ss_100C_1v60/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/min_ff_n40C_1v95/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/max_ss_100C_1v60/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/max_tt_025C_1v80/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/max_ff_n40C_1v95/sta.log'[/repr.filename]…
 Finished STA for the nom_tt_025C_1v80 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/min_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/nom_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Finished STA for the nom_ff_n40C_1v95 timing corner.
+Finished STA for the max_ss_100C_1v60 timing corner.
+Finished STA for the min_ss_100C_1v60 timing corner.
+Finished STA for the min_ff_n40C_1v95 timing corner.
+Finished STA for the nom_ss_100C_1v60 timing corner.
+Finished STA for the max_tt_025C_1v80 timing corner.
+Finished STA for the min_tt_025C_1v80 timing corner.
 Finished STA for the max_ff_n40C_1v95 timing corner.
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/48-openroad-stapostpnr/max_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/nom_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/nom_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/max_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/min_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/min_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/max_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/nom_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/min_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/48-openroad-stapostpnr/max_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
 Gating variable for step 'OpenROAD.IRDropReport' set to 'False'- the step will be skipped.
 Skipping step 'IR Drop Report'…
-Running 'Magic.StreamOut' at 'user_project_wrapper/runs/25_11_11_05_00/49-magic-streamout'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/49-magic-streamout/user_proj_example.get_bbox.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/49-magic-streamout/magic-streamout.log'[/repr.filename]…
-Running 'KLayout.StreamOut' at 'user_project_wrapper/runs/25_11_11_05_00/50-klayout-streamout'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/50-klayout-streamout/klayout-streamout.log'[/repr.filename]…
-Running 'Magic.WriteLEF' at 'user_project_wrapper/runs/25_11_11_05_00/51-magic-writelef'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/51-magic-writelef/magic-writelef.log'[/repr.filename]…
-Running 'Odb.CheckDesignAntennaProperties' at 'user_project_wrapper/runs/25_11_11_05_00/52-odb-checkdesignantennaproperties'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/52-odb-checkdesignantennaproperties/odb-checkdesignantennaproperties.log'[/repr.filename]…
+Running 'Magic.StreamOut' at 'user_project_wrapper/runs/26_05_01_21_48/49-magic-streamout'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/49-magic-streamout/user_proj_temp_sensor.get_bbox.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/49-magic-streamout/magic-streamout.log'[/repr.filename]…
+Running 'KLayout.StreamOut' at 'user_project_wrapper/runs/26_05_01_21_48/50-klayout-streamout'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/50-klayout-streamout/klayout-streamout.log'[/repr.filename]…
+Running 'Magic.WriteLEF' at 'user_project_wrapper/runs/26_05_01_21_48/51-magic-writelef'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/51-magic-writelef/magic-writelef.log'[/repr.filename]…
+Running 'Odb.CheckDesignAntennaProperties' at 'user_project_wrapper/runs/26_05_01_21_48/52-odb-checkdesignantennaproperties'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/52-odb-checkdesignantennaproperties/odb-checkdesignantennaproperties.log'[/repr.filename]…
 Cell 'user_project_wrapper' has (29) inout pin(s) without anetnna gate information not antenna diffusion information. They might be disconnected.
-Cell 'user_project_wrapper' has (309) input pin(s) without antenna gate information. They might not be connected to a gate.
-Cell 'user_project_wrapper' has (175) output pin(s) without antenna diffusion information. They might not be driven.
-Running 'KLayout.XOR' at 'user_project_wrapper/runs/25_11_11_05_00/53-klayout-xor'…
-Running XOR with 8 threads…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/53-klayout-xor/klayout-xor.log'[/repr.filename]…
-Running 'Checker.XOR' at 'user_project_wrapper/runs/25_11_11_05_00/54-checker-xor'…
+Cell 'user_project_wrapper' has (343) input pin(s) without antenna gate information. They might not be connected to a gate.
+Cell 'user_project_wrapper' has (147) output pin(s) without antenna diffusion information. They might not be driven.
+Running 'KLayout.XOR' at 'user_project_wrapper/runs/26_05_01_21_48/53-klayout-xor'…
+Running XOR with 16 threads…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/53-klayout-xor/klayout-xor.log'[/repr.filename]…
+Running 'Checker.XOR' at 'user_project_wrapper/runs/26_05_01_21_48/54-checker-xor'…
 Check for XOR differences clear.
-Running 'Magic.DRC' at 'user_project_wrapper/runs/25_11_11_05_00/55-magic-drc'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/55-magic-drc/magic-drc.log'[/repr.filename]…
-Running 'KLayout.DRC' at 'user_project_wrapper/runs/25_11_11_05_00/56-klayout-drc'…
-Running KLayout DRC with 8 threads…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/56-klayout-drc/klayout-drc.log'[/repr.filename]…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/56-klayout-drc/xml_drc_report_to_json.log'[/repr.filename]…
-Running 'Checker.MagicDRC' at 'user_project_wrapper/runs/25_11_11_05_00/57-checker-magicdrc'…
+Running 'Magic.DRC' at 'user_project_wrapper/runs/26_05_01_21_48/55-magic-drc'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/55-magic-drc/magic-drc.log'[/repr.filename]…
+Running 'KLayout.DRC' at 'user_project_wrapper/runs/26_05_01_21_48/56-klayout-drc'…
+Running KLayout DRC with 16 threads…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/56-klayout-drc/klayout-drc.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/56-klayout-drc/xml_drc_report_to_json.log'[/repr.filename]…
+Running 'Checker.MagicDRC' at 'user_project_wrapper/runs/26_05_01_21_48/57-checker-magicdrc'…
 Check for Magic DRC errors clear.
-Running 'Checker.KLayoutDRC' at 'user_project_wrapper/runs/25_11_11_05_00/58-checker-klayoutdrc'…
+Running 'Checker.KLayoutDRC' at 'user_project_wrapper/runs/26_05_01_21_48/58-checker-klayoutdrc'…
 Check for KLayout DRC errors clear.
-Running 'Magic.SpiceExtraction' at 'user_project_wrapper/runs/25_11_11_05_00/59-magic-spiceextraction'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/59-magic-spiceextraction/magic-spiceextraction.log'[/repr.filename]…
-Running 'Checker.IllegalOverlap' at 'user_project_wrapper/runs/25_11_11_05_00/60-checker-illegaloverlap'…
+Running 'Magic.SpiceExtraction' at 'user_project_wrapper/runs/26_05_01_21_48/59-magic-spiceextraction'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/59-magic-spiceextraction/magic-spiceextraction.log'[/repr.filename]…
+Running 'Checker.IllegalOverlap' at 'user_project_wrapper/runs/26_05_01_21_48/60-checker-illegaloverlap'…
 Check for Magic Illegal Overlap errors clear.
-Running 'Netgen.LVS' at 'user_project_wrapper/runs/25_11_11_05_00/61-netgen-lvs'…
-Logging subprocess to [repr.filename]'user_project_wrapper/runs/25_11_11_05_00/61-netgen-lvs/netgen-lvs.log'[/repr.filename]…
-Running 'Checker.LVS' at 'user_project_wrapper/runs/25_11_11_05_00/62-checker-lvs'…
+Running 'Netgen.LVS' at 'user_project_wrapper/runs/26_05_01_21_48/61-netgen-lvs'…
+Logging subprocess to [repr.filename]'user_project_wrapper/runs/26_05_01_21_48/61-netgen-lvs/netgen-lvs.log'[/repr.filename]…
+Running 'Checker.LVS' at 'user_project_wrapper/runs/26_05_01_21_48/62-checker-lvs'…
 Check for LVS errors clear.
 Gating variable for step 'Yosys.EQY' set to 'False'- the step will be skipped.
 Skipping step 'Equivalence Check'…
-Running 'Checker.SetupViolations' at 'user_project_wrapper/runs/25_11_11_05_00/63-checker-setupviolations'…
+Running 'Checker.SetupViolations' at 'user_project_wrapper/runs/26_05_01_21_48/63-checker-setupviolations'…
 No setup violations found
-Running 'Checker.HoldViolations' at 'user_project_wrapper/runs/25_11_11_05_00/64-checker-holdviolations'…
+Running 'Checker.HoldViolations' at 'user_project_wrapper/runs/26_05_01_21_48/64-checker-holdviolations'…
 No hold violations found
-Running 'Checker.MaxSlewViolations' at 'user_project_wrapper/runs/25_11_11_05_00/65-checker-maxslewviolations'…
+Running 'Checker.MaxSlewViolations' at 'user_project_wrapper/runs/26_05_01_21_48/65-checker-maxslewviolations'…
 Max Slew violations found in the following corners:
+* max_ff_n40C_1v95
 * max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ff_n40C_1v95
+* min_ss_100C_1v60
+* min_tt_025C_1v80
+* nom_ff_n40C_1v95
 * nom_ss_100C_1v60
+* nom_tt_025C_1v80
 No max slew violations found
-Running 'Checker.MaxCapViolations' at 'user_project_wrapper/runs/25_11_11_05_00/66-checker-maxcapviolations'…
+Running 'Checker.MaxCapViolations' at 'user_project_wrapper/runs/26_05_01_21_48/66-checker-maxcapviolations'…
 Max Cap violations found in the following corners:
+* max_ff_n40C_1v95
 * max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ff_n40C_1v95
+* min_ss_100C_1v60
+* min_tt_025C_1v80
+* nom_ff_n40C_1v95
 * nom_ss_100C_1v60
+* nom_tt_025C_1v80
 No max cap violations found
-Running 'Misc.ReportManufacturability' at 'user_project_wrapper/runs/25_11_11_05_00/67-misc-reportmanufacturability'…
-Saving views to '/home/marwan/caravel_user_project/openlane/user_project_wrapper/runs/25_11_11_05_00/final'…
+Running 'Misc.ReportManufacturability' at 'user_project_wrapper/runs/26_05_01_21_48/67-misc-reportmanufacturability'…
+Saving views to '/mnt/c/Users/mvcoo/caravel2_eegr463/openlane/user_project_wrapper/runs/26_05_01_21_48/final'…
 Flow complete.

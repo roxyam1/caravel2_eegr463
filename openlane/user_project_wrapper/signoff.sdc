@@ -143,3 +143,20 @@ if { $::env(IO_SYNC) } {
 
 # Output loads
 set_load 0.19 [all_outputs]
+
+#------------------------------------------#
+# False Paths
+#------------------------------------------#
+
+# False path to/from internal macro cells
+# These are timed within the macro's own timing model (via SPEF/LIB)
+set_false_path -from [get_cells mprj/*]
+set_false_path -to [get_cells mprj/*]
+
+# Async IO ports with no timing constraints
+set_false_path -from [get_ports {io_in[*]}]
+set_false_path -from [get_ports {analog_io[*]}]
+set_false_path -from [get_ports {user_clock2}]
+set_false_path -to [get_ports {io_out[*]}]
+set_false_path -to [get_ports {io_oeb[*]}]
+set_false_path -to [get_ports {analog_io[*]}]

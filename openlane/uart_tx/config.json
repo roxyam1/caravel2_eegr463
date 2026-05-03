@@ -1,0 +1,11 @@
+{
+   
+    "DESIGN_NAME": "uart_tx",
+
+    "VERILOG_FILES": ["dir::src/uart_tx.v"
+
+],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.0,
+    "DESIGN_IS_CORE": true
+}

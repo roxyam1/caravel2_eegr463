@@ -4,8 +4,8 @@ report_checks -unconstrained
 ===========================================================================
 ======================= max_tt_025C_1v80 Corner ===================================
 
-Startpoint: wb_rst_i (input port clocked by clk)
-Endpoint: mprj/_305_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: wbs_adr_i[4] (input port clocked by clk)
+Endpoint: wbs_dat_o[9] (output port clocked by clk)
 Path Group: clk
 Path Type: max
 
@@ -13,83 +13,53 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock clk (rise edge)
                                   5.570000    5.570000   clock network delay (propagated)
-                                 12.500000   18.070000 ^ input external delay
-     2    0.029772    0.000000    0.000000   18.070000 ^ wb_rst_i (in)
-                                                         wb_rst_i (net)
-                      0.002035    0.001018   18.071016 ^ mprj/input37/A (sky130_fd_sc_hd__buf_4)
-     3    0.111363    0.308380    0.256980   18.327997 ^ mprj/input37/X (sky130_fd_sc_hd__buf_4)
-                                                         mprj/net37 (net)
-                      0.321741    0.050331   18.378328 ^ mprj/_153_/A1 (sky130_fd_sc_hd__a21oi_4)
-     1    0.005451    0.072267    0.086493   18.464821 v mprj/_153_/Y (sky130_fd_sc_hd__a21oi_4)
-                                                         mprj/_039_ (net)
-                      0.072268    0.000293   18.465115 v mprj/hold50/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.004987    0.063794    0.575684   19.040798 v mprj/hold50/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net324 (net)
-                      0.063794    0.000343   19.041142 v mprj/hold8/A (sky130_fd_sc_hd__dlygate4sd3_1)
-    15    0.063174    0.309341    0.806931   19.848072 v mprj/hold8/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net282 (net)
-                      0.309500    0.006496   19.854568 v mprj/hold51/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     7    0.044986    0.236934    0.850402   20.704971 v mprj/hold51/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net325 (net)
-                      0.236944    0.001791   20.706760 v mprj/_160_/A (sky130_fd_sc_hd__nand2_2)
-     2    0.016700    0.116986    0.178462   20.885223 ^ mprj/_160_/Y (sky130_fd_sc_hd__nand2_2)
-                                                         mprj/_044_ (net)
-                      0.117089    0.001881   20.887104 ^ mprj/hold52/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     5    0.050752    0.497264    0.882233   21.769337 ^ mprj/hold52/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net326 (net)
-                      0.497300    0.004560   21.773897 ^ mprj/fanout124/A (sky130_fd_sc_hd__buf_6)
-    33    0.142286    0.284702    0.322210   22.096107 ^ mprj/fanout124/X (sky130_fd_sc_hd__buf_6)
-                                                         mprj/net124 (net)
-                      0.284864    0.006070   22.102177 ^ mprj/_161_/A (sky130_fd_sc_hd__inv_2)
-     2    0.007416    0.061816    0.070321   22.172497 v mprj/_161_/Y (sky130_fd_sc_hd__inv_2)
-                                                         mprj/_000_ (net)
-                      0.061819    0.000346   22.172844 v mprj/_233_/A2 (sky130_fd_sc_hd__a32o_1)
-     1    0.002309    0.038889    0.241434   22.414278 v mprj/_233_/X (sky130_fd_sc_hd__a32o_1)
-                                                         mprj/_009_ (net)
-                      0.038889    0.000094   22.414371 v mprj/hold157/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.002290    0.050240    0.541128   22.955500 v mprj/hold157/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net431 (net)
-                      0.050240    0.000165   22.955666 v mprj/hold41/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.002847    0.053229    0.550589   23.506254 v mprj/hold41/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net315 (net)
-                      0.053229    0.000211   23.506466 v mprj/hold158/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.002020    0.049067    0.544267   24.050732 v mprj/hold158/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         mprj/net432 (net)
-                      0.049067    0.000146   24.050877 v mprj/_305_/D (sky130_fd_sc_hd__dfxtp_4)
-                                             24.050877   data arrival time
+                                  3.890000    9.460000 v input external delay
+     1    0.200055    0.920000    0.000000    9.460000 v wbs_adr_i[4] (in)
+                                                         wbs_adr_i[4] (net)
+                      1.193208    0.136604    9.596603 v mprj/input5/A (sky130_fd_sc_hd__buf_2)
+     5    0.043510    0.127451    0.545676   10.142280 v mprj/input5/X (sky130_fd_sc_hd__buf_2)
+                                                         mprj/net5 (net)
+                      0.127528    0.003130   10.145410 v mprj/fanout345/A (sky130_fd_sc_hd__clkbuf_4)
+    10    0.052543    0.110100    0.244615   10.390024 v mprj/fanout345/X (sky130_fd_sc_hd__clkbuf_4)
+                                                         mprj/net345 (net)
+                      0.110209    0.001478   10.391502 v mprj/_3177_/A (sky130_fd_sc_hd__inv_2)
+    10    0.065744    0.299407    0.259677   10.651179 ^ mprj/_3177_/Y (sky130_fd_sc_hd__inv_2)
+                                                         mprj/_2740_ (net)
+                      0.300119    0.012001   10.663180 ^ mprj/_3261_/A (sky130_fd_sc_hd__or2_2)
+     9    0.037633    0.196733    0.293881   10.957062 ^ mprj/_3261_/X (sky130_fd_sc_hd__or2_2)
+                                                         mprj/_2792_ (net)
+                      0.196795    0.002885   10.959946 ^ mprj/_3320_/A2 (sky130_fd_sc_hd__o221a_1)
+     1    0.003578    0.060073    0.211557   11.171503 ^ mprj/_3320_/X (sky130_fd_sc_hd__o221a_1)
+                                                         mprj/_2842_ (net)
+                      0.060073    0.000252   11.171756 ^ mprj/_3321_/B1 (sky130_fd_sc_hd__a21o_1)
+     1    0.002558    0.037697    0.078647   11.250402 ^ mprj/_3321_/X (sky130_fd_sc_hd__a21o_1)
+                                                         mprj/_2843_ (net)
+                      0.037700    0.000175   11.250578 ^ mprj/_3322_/A1 (sky130_fd_sc_hd__mux2_1)
+     1    0.009990    0.100872    0.162356   11.412934 ^ mprj/_3322_/X (sky130_fd_sc_hd__mux2_1)
+                                                         mprj/_2844_ (net)
+                      0.100877    0.000856   11.413791 ^ mprj/_3323_/B1 (sky130_fd_sc_hd__o211a_1)
+     1    0.003497    0.048341    0.156648   11.570438 ^ mprj/_3323_/X (sky130_fd_sc_hd__o211a_1)
+                                                         mprj/_2845_ (net)
+                      0.048343    0.000236   11.570675 ^ mprj/_3324_/C1 (sky130_fd_sc_hd__a221o_1)
+     1    0.010628    0.115418    0.150116   11.720791 ^ mprj/_3324_/X (sky130_fd_sc_hd__a221o_1)
+                                                         mprj/net107 (net)
+                      0.115424    0.000998   11.721789 ^ mprj/output107/A (sky130_fd_sc_hd__buf_2)
+     1    0.497085    2.344796    1.158532   12.880322 ^ mprj/output107/X (sky130_fd_sc_hd__buf_2)
+                                                         wbs_dat_o[9] (net)
+                      2.803374    0.802409   13.682730 ^ wbs_dat_o[9] (out)
+                                             13.682730   data arrival time
 
-                                 25.000000   25.000000   clock clk (rise edge)
-                                  4.650000   29.650000   clock source latency
-     2    0.052621    0.610000    0.000000   29.650000 ^ wb_clk_i (in)
-                                                         wb_clk_i (net)
-                      0.622238    0.006120   29.656118 ^ mprj/wire3/A (sky130_fd_sc_hd__buf_4)
-     3    0.049956    0.148858    0.305967   29.962086 ^ mprj/wire3/X (sky130_fd_sc_hd__buf_4)
-                                                         mprj/net274 (net)
-                      0.150012    0.010555   29.972641 ^ mprj/wire2/A (sky130_fd_sc_hd__buf_6)
-     3    0.112631    0.225562    0.253365   30.226006 ^ mprj/wire2/X (sky130_fd_sc_hd__buf_6)
-                                                         mprj/net273 (net)
-                      0.226972    0.014516   30.240522 ^ mprj/_155_/A1 (sky130_fd_sc_hd__mux2_1)
-     3    0.055185    0.482949    0.488491   30.729013 ^ mprj/_155_/X (sky130_fd_sc_hd__mux2_1)
-                                                         mprj/clk (net)
-                      0.483029    0.005222   30.734236 ^ mprj/wire1/A (sky130_fd_sc_hd__buf_4)
-     3    0.051941    0.152289    0.287500   31.021736 ^ mprj/wire1/X (sky130_fd_sc_hd__buf_4)
-                                                         mprj/net272 (net)
-                      0.153434    0.010665   31.032400 ^ mprj/clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
-     9    0.097480    0.114495    0.218130   31.250530 ^ mprj/clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
-                                                         mprj/clknet_0_clk (net)
-                      0.115440    0.008352   31.258883 ^ mprj/clkbuf_2_2__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    21    0.068926    0.087363    0.183725   31.442608 ^ mprj/clkbuf_2_2__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
-                                                         mprj/clknet_2_2__leaf_clk (net)
-                      0.091346    0.014580   31.457188 ^ mprj/_305_/CLK (sky130_fd_sc_hd__dfxtp_4)
-                                 -0.250000   31.207188   clock uncertainty
-                                  0.000000   31.207188   clock reconvergence pessimism
-                                 -0.103199   31.103989   library setup time
-                                             31.103989   data required time
+                                100.000000  100.000000   clock clk (rise edge)
+                                  4.650000  104.649994   clock network delay (propagated)
+                                 -0.250000  104.399994   clock uncertainty
+                                  0.000000  104.399994   clock reconvergence pessimism
+                                 -3.620000  100.779999   output external delay
+                                            100.779999   data required time
 ---------------------------------------------------------------------------------------------
-                                             31.103989   data required time
-                                            -24.050877   data arrival time
+                                            100.779999   data required time
+                                            -13.682730   data arrival time
 ---------------------------------------------------------------------------------------------
-                                              7.053110   slack (MET)
+                                             87.097267   slack (MET)
 
 
 
@@ -107,48 +77,289 @@ No paths found.
 ============================================================================
 ======================= max_tt_025C_1v80 Corner ===================================
 
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+io_out[8]                               1.500000    5.005103   -3.505103 (VIOLATED)
+io_out[16]                              1.500000    4.996294   -3.496294 (VIOLATED)
+io_out[7]                               1.500000    4.483777   -2.983777 (VIOLATED)
+la_data_out[40]                         1.500000    4.327374   -2.827375 (VIOLATED)
+la_data_out[24]                         1.500000    4.240129   -2.740130 (VIOLATED)
+la_data_out[23]                         1.500000    4.238180   -2.738180 (VIOLATED)
+io_out[15]                              1.500000    3.942724   -2.442724 (VIOLATED)
+la_data_out[45]                         1.500000    3.821126   -2.321126 (VIOLATED)
+io_out[17]                              1.500000    3.767936   -2.267936 (VIOLATED)
+io_out[14]                              1.500000    3.681930   -2.181930 (VIOLATED)
+la_data_out[39]                         1.500000    3.638345   -2.138345 (VIOLATED)
+mprj/output43/X                         1.500000    3.593984   -2.093984 (VIOLATED)
+la_data_out[34]                         1.500000    3.559568   -2.059569 (VIOLATED)
+la_data_out[21]                         1.500000    3.507408   -2.007409 (VIOLATED)
+mprj/output30/X                         1.500000    3.505483   -2.005483 (VIOLATED)
+la_data_out[33]                         1.500000    3.464351   -1.964351 (VIOLATED)
+la_data_out[44]                         1.500000    3.432091   -1.932091 (VIOLATED)
+la_data_out[22]                         1.500000    3.412867   -1.912867 (VIOLATED)
+la_data_out[37]                         1.500000    3.412525   -1.912525 (VIOLATED)
+la_data_out[32]                         1.500000    3.410569   -1.910569 (VIOLATED)
+mprj/output31/X                         1.500000    3.365239   -1.865239 (VIOLATED)
+mprj/output32/X                         1.500000    3.348558   -1.848558 (VIOLATED)
+io_out[13]                              1.500000    3.334481   -1.834481 (VIOLATED)
+la_data_out[42]                         1.500000    3.312239   -1.812240 (VIOLATED)
+la_data_out[36]                         1.500000    3.305821   -1.805821 (VIOLATED)
+io_out[9]                               1.500000    3.304452   -1.804452 (VIOLATED)
+io_out[6]                               1.500000    3.304041   -1.804041 (VIOLATED)
+mprj/output84/X                         1.500000    3.301315   -1.801315 (VIOLATED)
+la_data_out[35]                         1.500000    3.282778   -1.782778 (VIOLATED)
+io_out[10]                              1.500000    3.274505   -1.774505 (VIOLATED)
+mprj/output42/X                         1.500000    3.274084   -1.774084 (VIOLATED)
+mprj/output28/X                         1.500000    3.268273   -1.768273 (VIOLATED)
+mprj/output41/X                         1.500000    3.252541   -1.752541 (VIOLATED)
+la_data_out[38]                         1.500000    3.240895   -1.740895 (VIOLATED)
+la_data_out[41]                         1.500000    3.233612   -1.733612 (VIOLATED)
+io_out[19]                              1.500000    3.212523   -1.712523 (VIOLATED)
+mprj/output61/X                         1.500000    3.201491   -1.701491 (VIOLATED)
+mprj/output60/X                         1.500000    3.199631   -1.699631 (VIOLATED)
+mprj/output44/X                         1.500000    3.181665   -1.681665 (VIOLATED)
+la_data_out[28]                         1.500000    3.152871   -1.652871 (VIOLATED)
+io_out[12]                              1.500000    3.146850   -1.646850 (VIOLATED)
+mprj/output79/X                         1.500000    3.142197   -1.642197 (VIOLATED)
+mprj/output80/X                         1.500000    3.126048   -1.626048 (VIOLATED)
+la_data_out[9]                          1.500000    3.122710   -1.622710 (VIOLATED)
+mprj/output72/X                         1.500000    3.117722   -1.617722 (VIOLATED)
+mprj/output73/X                         1.500000    3.117329   -1.617329 (VIOLATED)
+la_data_out[25]                         1.500000    3.108676   -1.608676 (VIOLATED)
+io_out[18]                              1.500000    3.105351   -1.605351 (VIOLATED)
+mprj/output29/X                         1.500000    3.103576   -1.603576 (VIOLATED)
+mprj/output27/X                         1.500000    3.095371   -1.595371 (VIOLATED)
+mprj/output76/X                         1.500000    3.079053   -1.579053 (VIOLATED)
+mprj/output83/X                         1.500000    3.068781   -1.568781 (VIOLATED)
+la_data_out[3]                          1.500000    3.064001   -1.564001 (VIOLATED)
+mprj/output77/X                         1.500000    3.052536   -1.552536 (VIOLATED)
+la_data_out[17]                         1.500000    3.049504   -1.549504 (VIOLATED)
+io_out[5]                               1.500000    3.027273   -1.527273 (VIOLATED)
+la_data_out[43]                         1.500000    3.026628   -1.526628 (VIOLATED)
+io_out[20]                              1.500000    2.997142   -1.497142 (VIOLATED)
+mprj/output70/X                         1.500000    2.991467   -1.491467 (VIOLATED)
+mprj/output40/X                         1.500000    2.986335   -1.486335 (VIOLATED)
+mprj/output75/X                         1.500000    2.977821   -1.477821 (VIOLATED)
+la_data_out[7]                          1.500000    2.963373   -1.463373 (VIOLATED)
+mprj/output81/X                         1.500000    2.935437   -1.435437 (VIOLATED)
+mprj/output82/X                         1.500000    2.935020   -1.435020 (VIOLATED)
+la_data_out[26]                         1.500000    2.890629   -1.390629 (VIOLATED)
+mprj/output71/X                         1.500000    2.864771   -1.364771 (VIOLATED)
+mprj/output25/X                         1.500000    2.833058   -1.333058 (VIOLATED)
+wbs_dat_o[9]                            1.500000    2.803374   -1.303374 (VIOLATED)
+io_out[11]                              1.500000    2.801191   -1.301191 (VIOLATED)
+la_data_out[5]                          1.500000    2.781491   -1.281491 (VIOLATED)
+mprj/output74/X                         1.500000    2.778604   -1.278604 (VIOLATED)
+mprj/output62/X                         1.500000    2.768381   -1.268381 (VIOLATED)
+mprj/output26/X                         1.500000    2.758979   -1.258979 (VIOLATED)
+la_data_out[6]                          1.500000    2.717056   -1.217056 (VIOLATED)
+mprj/output90/X                         1.500000    2.711407   -1.211407 (VIOLATED)
+mprj/output58/X                         1.500000    2.704567   -1.204567 (VIOLATED)
+mprj/output33/X                         1.500000    2.701098   -1.201098 (VIOLATED)
+mprj/output78/X                         1.500000    2.695545   -1.195545 (VIOLATED)
+mprj/output65/X                         1.500000    2.691511   -1.191511 (VIOLATED)
+mprj/output53/X                         1.500000    2.684058   -1.184058 (VIOLATED)
+la_data_out[1]                          1.500000    2.659571   -1.159571 (VIOLATED)
+mprj/output34/X                         1.500000    2.653679   -1.153679 (VIOLATED)
+la_data_out[8]                          1.500000    2.646314   -1.146314 (VIOLATED)
+wbs_dat_o[11]                           1.500000    2.636107   -1.136107 (VIOLATED)
+la_data_out[2]                          1.500000    2.630642   -1.130643 (VIOLATED)
+mprj/output63/X                         1.500000    2.629914   -1.129914 (VIOLATED)
+la_data_out[4]                          1.500000    2.622347   -1.122347 (VIOLATED)
+mprj/output59/X                         1.500000    2.614204   -1.114204 (VIOLATED)
+mprj/output88/X                         1.500000    2.595612   -1.095612 (VIOLATED)
+la_data_out[0]                          1.500000    2.577362   -1.077362 (VIOLATED)
+mprj/output35/X                         1.500000    2.555154   -1.055154 (VIOLATED)
+wbs_dat_o[14]                           1.500000    2.531832   -1.031832 (VIOLATED)
+wbs_dat_o[7]                            1.500000    2.490455   -0.990455 (VIOLATED)
+wbs_dat_o[12]                           1.500000    2.467778   -0.967778 (VIOLATED)
+mprj/output86/X                         1.500000    2.453997   -0.953997 (VIOLATED)
+wbs_dat_o[13]                           1.500000    2.426274   -0.926274 (VIOLATED)
+mprj/output87/X                         1.500000    2.410774   -0.910775 (VIOLATED)
+mprj/output89/X                         1.500000    2.370991   -0.870992 (VIOLATED)
+mprj/output56/X                         1.500000    2.365464   -0.865464 (VIOLATED)
+mprj/output107/X                        1.500000    2.344796   -0.844796 (VIOLATED)
+mprj/output67/X                         1.500000    2.336050   -0.836050 (VIOLATED)
+wbs_dat_o[6]                            1.500000    2.332189   -0.832189 (VIOLATED)
+mprj/output85/X                         1.500000    2.331894   -0.831894 (VIOLATED)
+wbs_ack_o                               1.500000    2.327273   -0.827273 (VIOLATED)
+wbs_dat_o[1]                            1.500000    2.312476   -0.812476 (VIOLATED)
+mprj/output45/X                         1.500000    2.304665   -0.804665 (VIOLATED)
+la_data_out[20]                         1.500000    2.295434   -0.795434 (VIOLATED)
+wbs_dat_o[15]                           1.500000    2.268681   -0.768681 (VIOLATED)
+wbs_dat_o[0]                            1.500000    2.254369   -0.754369 (VIOLATED)
+wbs_dat_o[5]                            1.500000    2.251011   -0.751011 (VIOLATED)
+wbs_dat_o[3]                            1.500000    2.250160   -0.750160 (VIOLATED)
+mprj/output94/X                         1.500000    2.244772   -0.744772 (VIOLATED)
+mprj/output97/X                         1.500000    2.234570   -0.734570 (VIOLATED)
+wbs_dat_o[2]                            1.500000    2.223865   -0.723865 (VIOLATED)
+wbs_dat_o[10]                           1.500000    2.191638   -0.691638 (VIOLATED)
+la_data_out[16]                         1.500000    2.190186   -0.690186 (VIOLATED)
+wbs_dat_o[4]                            1.500000    2.184440   -0.684440 (VIOLATED)
+mprj/output96/X                         1.500000    2.172002   -0.672002 (VIOLATED)
+la_data_out[13]                         1.500000    2.149645   -0.649645 (VIOLATED)
+wbs_dat_o[8]                            1.500000    2.148647   -0.648647 (VIOLATED)
+mprj/output95/X                         1.500000    2.129902   -0.629902 (VIOLATED)
+la_data_out[19]                         1.500000    2.114742   -0.614742 (VIOLATED)
+io_out[23]                              1.500000    2.098157   -0.598157 (VIOLATED)
+la_data_out[18]                         1.500000    2.084471   -0.584472 (VIOLATED)
+la_data_out[27]                         1.500000    2.083792   -0.583793 (VIOLATED)
+la_data_out[10]                         1.500000    2.074313   -0.574313 (VIOLATED)
+mprj/output105/X                        1.500000    2.072061   -0.572061 (VIOLATED)
+mprj/output57/X                         1.500000    2.064941   -0.564941 (VIOLATED)
+la_data_out[12]                         1.500000    2.063157   -0.563157 (VIOLATED)
+la_data_out[31]                         1.500000    2.053955   -0.553955 (VIOLATED)
+la_data_out[15]                         1.500000    2.038929   -0.538928 (VIOLATED)
+io_out[22]                              1.500000    2.032924   -0.532924 (VIOLATED)
+mprj/output91/X                         1.500000    2.031472   -0.531472 (VIOLATED)
+la_data_out[29]                         1.500000    2.027837   -0.527837 (VIOLATED)
+la_data_out[30]                         1.500000    2.016439   -0.516439 (VIOLATED)
+mprj/output98/X                         1.500000    2.011087   -0.511087 (VIOLATED)
+la_data_out[14]                         1.500000    1.993010   -0.493010 (VIOLATED)
+mprj/output104/X                        1.500000    1.983597   -0.483597 (VIOLATED)
+la_data_out[11]                         1.500000    1.977774   -0.477774 (VIOLATED)
+mprj/output99/X                         1.500000    1.975884   -0.475884 (VIOLATED)
+mprj/output52/X                         1.500000    1.971457   -0.471457 (VIOLATED)
+mprj/output92/X                         1.500000    1.959078   -0.459078 (VIOLATED)
+mprj/output49/X                         1.500000    1.956279   -0.456279 (VIOLATED)
+mprj/output103/X                        1.500000    1.949594   -0.449595 (VIOLATED)
+mprj/output101/X                        1.500000    1.943844   -0.443844 (VIOLATED)
+mprj/output93/X                         1.500000    1.937097   -0.437097 (VIOLATED)
+mprj/output100/X                        1.500000    1.929841   -0.429841 (VIOLATED)
+mprj/output55/X                         1.500000    1.909783   -0.409783 (VIOLATED)
+mprj/output46/X                         1.500000    1.903854   -0.403855 (VIOLATED)
+mprj/output102/X                        1.500000    1.897714   -0.397715 (VIOLATED)
+mprj/output48/X                         1.500000    1.893667   -0.393667 (VIOLATED)
+io_out[24]                              1.500000    1.889622   -0.389622 (VIOLATED)
+mprj/output54/X                         1.500000    1.888304   -0.388304 (VIOLATED)
+mprj/output38/X                         1.500000    1.877227   -0.377227 (VIOLATED)
+mprj/output106/X                        1.500000    1.863393   -0.363393 (VIOLATED)
+mprj/output37/X                         1.500000    1.847672   -0.347672 (VIOLATED)
+mprj/output69/X                         1.500000    1.836475   -0.336475 (VIOLATED)
+mprj/output51/X                         1.500000    1.834740   -0.334740 (VIOLATED)
+mprj/output64/X                         1.500000    1.824629   -0.324629 (VIOLATED)
+mprj/output36/X                         1.500000    1.823565   -0.323565 (VIOLATED)
+mprj/output50/X                         1.500000    1.820540   -0.320540 (VIOLATED)
+mprj/output66/X                         1.500000    1.805788   -0.305788 (VIOLATED)
+mprj/output68/X                         1.500000    1.802837   -0.302837 (VIOLATED)
+mprj/output47/X                         1.500000    1.790976   -0.290976 (VIOLATED)
+io_out[25]                              1.500000    1.743990   -0.243990 (VIOLATED)
+mprj/output39/X                         1.500000    1.734613   -0.234613 (VIOLATED)
+mprj/input11/A                          1.500000    1.574172   -0.074172 (VIOLATED)
+mprj/input20/A                          1.500000    1.534168   -0.034169 (VIOLATED)
+
 max fanout
 
 Pin                                   Limit Fanout  Slack
 ---------------------------------------------------------
-mprj/fanout124/X                         10     33    -23 (VIOLATED)
-mprj/fanout125/X                         10     33    -23 (VIOLATED)
-mprj/_159_/Y                             10     29    -19 (VIOLATED)
-mprj/_156_/X                             10     27    -17 (VIOLATED)
-mprj/_195_/X                             10     23    -13 (VIOLATED)
-mprj/_182_/X                             10     21    -11 (VIOLATED)
-mprj/clkbuf_2_2__f_clk/X                 10     21    -11 (VIOLATED)
-mprj/_176_/Y                             10     19     -9 (VIOLATED)
-mprj/_297_/Q                             10     19     -9 (VIOLATED)
-mprj/clkbuf_2_1__f_clk/X                 10     19     -9 (VIOLATED)
-mprj/clkbuf_2_3__f_clk/X                 10     19     -9 (VIOLATED)
-mprj/clkbuf_2_0__f_clk/X                 10     17     -7 (VIOLATED)
-mprj/hold140/X                           10     17     -7 (VIOLATED)
-mprj/wire4/X                             10     17     -7 (VIOLATED)
-mprj/_157_/Y                             10     15     -5 (VIOLATED)
-mprj/_298_/Q                             10     15     -5 (VIOLATED)
-mprj/_301_/Q                             10     15     -5 (VIOLATED)
-mprj/_305_/Q                             10     15     -5 (VIOLATED)
-mprj/hold8/X                             10     15     -5 (VIOLATED)
-mprj/_228_/X                             10     13     -3 (VIOLATED)
-mprj/_299_/Q                             10     13     -3 (VIOLATED)
-mprj/_302_/Q                             10     13     -3 (VIOLATED)
-mprj/_303_/Q                             10     13     -3 (VIOLATED)
-mprj/_309_/Q                             10     13     -3 (VIOLATED)
-mprj/_311_/Q                             10     13     -3 (VIOLATED)
-mprj/_158_/Y                             10     11        (VIOLATED)
-mprj/_175_/X                             10     11        (VIOLATED)
-mprj/_300_/Q                             10     11        (VIOLATED)
-mprj/_308_/Q                             10     11        (VIOLATED)
-mprj/_310_/Q                             10     11        (VIOLATED)
-mprj/_312_/Q                             10     11        (VIOLATED)
+mprj/clkbuf_2_2__f_wb_clk_i/X            10     18     -8 (VIOLATED)
+mprj/clkbuf_2_3__f_wb_clk_i/X            10     16     -6 (VIOLATED)
+mprj/_6406_/Q                            10     13     -3 (VIOLATED)
+mprj/clkbuf_2_0__f_wb_clk_i/X            10     12     -2 (VIOLATED)
+mprj/clkbuf_2_1__f_wb_clk_i/X            10     12     -2 (VIOLATED)
+mprj/_3172_/Y                            10     11        (VIOLATED)
+mprj/fanout150/X                         10     11        (VIOLATED)
+mprj/fanout165/X                         10     11        (VIOLATED)
+mprj/fanout173/X                         10     11        (VIOLATED)
+mprj/fanout313/X                         10     11        (VIOLATED)
+mprj/fanout316/X                         10     11        (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+mprj/output43/X                         0.315867    0.808694   -0.492827 (VIOLATED)
+mprj/output31/X                         0.315867    0.745143   -0.429276 (VIOLATED)
+mprj/output30/X                         0.315867    0.740725   -0.424858 (VIOLATED)
+mprj/output42/X                         0.315867    0.734903   -0.419036 (VIOLATED)
+mprj/output32/X                         0.315867    0.707607   -0.391740 (VIOLATED)
+mprj/output60/X                         0.315867    0.696272   -0.380405 (VIOLATED)
+mprj/output84/X                         0.315867    0.695672   -0.379805 (VIOLATED)
+mprj/output61/X                         0.315867    0.694591   -0.378724 (VIOLATED)
+mprj/output79/X                         0.315867    0.688799   -0.372932 (VIOLATED)
+mprj/output28/X                         0.315867    0.682303   -0.366436 (VIOLATED)
+mprj/output41/X                         0.315867    0.680243   -0.364376 (VIOLATED)
+mprj/output44/X                         0.315867    0.667662   -0.351795 (VIOLATED)
+mprj/output29/X                         0.315867    0.660620   -0.344753 (VIOLATED)
+mprj/output73/X                         0.315867    0.654531   -0.338664 (VIOLATED)
+mprj/output72/X                         0.315867    0.654476   -0.338609 (VIOLATED)
+mprj/output80/X                         0.315867    0.650684   -0.334817 (VIOLATED)
+mprj/output77/X                         0.315867    0.649772   -0.333905 (VIOLATED)
+mprj/output27/X                         0.315867    0.649124   -0.333257 (VIOLATED)
+mprj/output76/X                         0.315867    0.645030   -0.329163 (VIOLATED)
+mprj/output83/X                         0.315867    0.643681   -0.327814 (VIOLATED)
+mprj/output40/X                         0.315867    0.626631   -0.310764 (VIOLATED)
+mprj/output70/X                         0.315867    0.625352   -0.309485 (VIOLATED)
+mprj/output75/X                         0.315867    0.624319   -0.308452 (VIOLATED)
+mprj/output81/X                         0.315867    0.616029   -0.300162 (VIOLATED)
+mprj/output71/X                         0.315867    0.613659   -0.297792 (VIOLATED)
+mprj/output82/X                         0.315867    0.613598   -0.297731 (VIOLATED)
+mprj/output25/X                         0.315867    0.601227   -0.285360 (VIOLATED)
+mprj/output74/X                         0.315867    0.591677   -0.275810 (VIOLATED)
+mprj/output58/X                         0.315867    0.590996   -0.275129 (VIOLATED)
+mprj/output26/X                         0.315867    0.579042   -0.263175 (VIOLATED)
+mprj/output62/X                         0.315867    0.578587   -0.262720 (VIOLATED)
+mprj/output33/X                         0.315867    0.578434   -0.262567 (VIOLATED)
+mprj/output34/X                         0.315867    0.574149   -0.258282 (VIOLATED)
+mprj/output65/X                         0.315867    0.573229   -0.257362 (VIOLATED)
+mprj/output59/X                         0.315867    0.572587   -0.256720 (VIOLATED)
+mprj/output90/X                         0.315867    0.571292   -0.255425 (VIOLATED)
+mprj/output78/X                         0.315867    0.569150   -0.253283 (VIOLATED)
+mprj/output53/X                         0.315867    0.568424   -0.252557 (VIOLATED)
+mprj/output63/X                         0.315867    0.554050   -0.238183 (VIOLATED)
+mprj/output35/X                         0.315867    0.551750   -0.235883 (VIOLATED)
+mprj/output88/X                         0.315867    0.547559   -0.231692 (VIOLATED)
+mprj/output86/X                         0.315867    0.518208   -0.202341 (VIOLATED)
+mprj/output87/X                         0.315867    0.507329   -0.191462 (VIOLATED)
+mprj/output56/X                         0.315867    0.498290   -0.182423 (VIOLATED)
+mprj/output89/X                         0.315867    0.497973   -0.182106 (VIOLATED)
+mprj/output107/X                        0.315867    0.497085   -0.181218 (VIOLATED)
+mprj/output67/X                         0.315867    0.492308   -0.176441 (VIOLATED)
+mprj/output85/X                         0.315867    0.491089   -0.175222 (VIOLATED)
+mprj/output45/X                         0.315867    0.485018   -0.169151 (VIOLATED)
+mprj/output94/X                         0.315867    0.474352   -0.158485 (VIOLATED)
+mprj/output97/X                         0.315867    0.469243   -0.153376 (VIOLATED)
+mprj/output96/X                         0.315867    0.452607   -0.136740 (VIOLATED)
+mprj/output95/X                         0.315867    0.449402   -0.133535 (VIOLATED)
+mprj/output105/X                        0.315867    0.437685   -0.121818 (VIOLATED)
+mprj/output57/X                         0.315867    0.435567   -0.119700 (VIOLATED)
+mprj/output91/X                         0.315867    0.432450   -0.116583 (VIOLATED)
+mprj/output104/X                        0.315867    0.420626   -0.104759 (VIOLATED)
+mprj/output98/X                         0.315867    0.420567   -0.104700 (VIOLATED)
+mprj/output99/X                         0.315867    0.420124   -0.104257 (VIOLATED)
+mprj/output52/X                         0.315867    0.416218   -0.100351 (VIOLATED)
+mprj/output92/X                         0.315867    0.415984   -0.100117 (VIOLATED)
+mprj/output103/X                        0.315867    0.413020   -0.097153 (VIOLATED)
+mprj/output101/X                        0.315867    0.412435   -0.096568 (VIOLATED)
+mprj/output49/X                         0.315867    0.410360   -0.094493 (VIOLATED)
+mprj/output100/X                        0.315867    0.409663   -0.093796 (VIOLATED)
+mprj/output93/X                         0.315867    0.406813   -0.090946 (VIOLATED)
+mprj/output55/X                         0.315867    0.403772   -0.087905 (VIOLATED)
+mprj/output102/X                        0.315867    0.402689   -0.086822 (VIOLATED)
+mprj/output46/X                         0.315867    0.401090   -0.085223 (VIOLATED)
+mprj/output54/X                         0.315867    0.397581   -0.081714 (VIOLATED)
+mprj/output48/X                         0.315867    0.397023   -0.081156 (VIOLATED)
+mprj/output106/X                        0.315867    0.394660   -0.078793 (VIOLATED)
+mprj/output38/X                         0.315867    0.393315   -0.077448 (VIOLATED)
+mprj/output37/X                         0.315867    0.393182   -0.077315 (VIOLATED)
+mprj/output69/X                         0.315867    0.390782   -0.074915 (VIOLATED)
+mprj/output64/X                         0.315867    0.389155   -0.073288 (VIOLATED)
+mprj/output51/X                         0.315867    0.386085   -0.070218 (VIOLATED)
+mprj/output66/X                         0.315867    0.384430   -0.068563 (VIOLATED)
+mprj/output36/X                         0.315867    0.383922   -0.068055 (VIOLATED)
+mprj/output68/X                         0.315867    0.383428   -0.067561 (VIOLATED)
+mprj/output50/X                         0.315867    0.381947   -0.066080 (VIOLATED)
+mprj/output47/X                         0.315867    0.377511   -0.061644 (VIOLATED)
+mprj/output39/X                         0.315867    0.363304   -0.047437 (VIOLATED)
 
 
 
 ===========================================================================
 report_parasitic_annotation -report_unannotated
 ============================================================================
-Found 186 unannotated drivers.
+Found 190 unannotated drivers.
  analog_io[0]
  analog_io[10]
  analog_io[11]
@@ -178,169 +389,173 @@ Found 186 unannotated drivers.
  analog_io[7]
  analog_io[8]
  analog_io[9]
- io_in[10]
- io_in[11]
- io_in[12]
- io_in[13]
- io_in[14]
- io_in[15]
- io_in[16]
- io_in[17]
- io_in[18]
- io_in[19]
- io_in[20]
- io_in[21]
- io_in[22]
- io_in[23]
- io_in[24]
- io_in[25]
- io_in[26]
- io_in[27]
- io_in[28]
- io_in[29]
- io_in[8]
- io_in[9]
  user_clock2
- mprj/clkload0/X
- mprj/clkload1/X
- mprj/clkload2/X
- mprj/user_proj_example_141/HI
- mprj/user_proj_example_142/HI
- mprj/user_proj_example_143/HI
- mprj/user_proj_example_144/HI
- mprj/user_proj_example_145/HI
- mprj/user_proj_example_146/HI
- mprj/user_proj_example_147/HI
- mprj/user_proj_example_148/HI
- mprj/user_proj_example_149/HI
- mprj/user_proj_example_150/HI
- mprj/user_proj_example_151/HI
- mprj/user_proj_example_152/HI
- mprj/user_proj_example_153/HI
- mprj/user_proj_example_154/HI
- mprj/user_proj_example_155/HI
- mprj/user_proj_example_156/HI
- mprj/user_proj_example_157/HI
- mprj/user_proj_example_158/HI
- mprj/user_proj_example_159/HI
- mprj/user_proj_example_160/HI
- mprj/user_proj_example_161/HI
- mprj/user_proj_example_162/HI
- mprj/user_proj_example_163/HI
- mprj/user_proj_example_164/HI
- mprj/user_proj_example_165/HI
- mprj/user_proj_example_166/HI
- mprj/user_proj_example_167/HI
- mprj/user_proj_example_168/HI
- mprj/user_proj_example_169/HI
- mprj/user_proj_example_170/HI
- mprj/user_proj_example_171/HI
- mprj/user_proj_example_172/HI
- mprj/user_proj_example_173/HI
- mprj/user_proj_example_174/HI
- mprj/user_proj_example_175/HI
- mprj/user_proj_example_176/HI
- mprj/user_proj_example_177/HI
- mprj/user_proj_example_178/HI
- mprj/user_proj_example_179/HI
- mprj/user_proj_example_180/HI
- mprj/user_proj_example_181/HI
- mprj/user_proj_example_182/HI
- mprj/user_proj_example_183/HI
- mprj/user_proj_example_184/HI
- mprj/user_proj_example_185/HI
- mprj/user_proj_example_186/HI
- mprj/user_proj_example_187/HI
- mprj/user_proj_example_188/HI
- mprj/user_proj_example_189/HI
- mprj/user_proj_example_190/HI
- mprj/user_proj_example_191/HI
- mprj/user_proj_example_192/HI
- mprj/user_proj_example_193/HI
- mprj/user_proj_example_194/HI
- mprj/user_proj_example_195/HI
- mprj/user_proj_example_196/HI
- mprj/user_proj_example_197/HI
- mprj/user_proj_example_198/HI
- mprj/user_proj_example_199/HI
- mprj/user_proj_example_200/HI
- mprj/user_proj_example_201/HI
- mprj/user_proj_example_202/HI
- mprj/user_proj_example_203/HI
- mprj/user_proj_example_204/HI
- mprj/user_proj_example_205/HI
- mprj/user_proj_example_206/HI
- mprj/user_proj_example_207/HI
- mprj/user_proj_example_208/HI
- mprj/user_proj_example_209/HI
- mprj/user_proj_example_210/HI
- mprj/user_proj_example_211/HI
- mprj/user_proj_example_212/HI
- mprj/user_proj_example_213/HI
- mprj/user_proj_example_214/HI
- mprj/user_proj_example_215/HI
- mprj/user_proj_example_216/HI
- mprj/user_proj_example_217/HI
- mprj/user_proj_example_218/HI
- mprj/user_proj_example_219/HI
- mprj/user_proj_example_220/HI
- mprj/user_proj_example_221/HI
- mprj/user_proj_example_222/HI
- mprj/user_proj_example_223/HI
- mprj/user_proj_example_224/HI
- mprj/user_proj_example_225/HI
- mprj/user_proj_example_226/HI
- mprj/user_proj_example_227/HI
- mprj/user_proj_example_228/HI
- mprj/user_proj_example_229/HI
- mprj/user_proj_example_230/HI
- mprj/user_proj_example_231/HI
- mprj/user_proj_example_232/HI
- mprj/user_proj_example_233/HI
- mprj/user_proj_example_234/HI
- mprj/user_proj_example_235/HI
- mprj/user_proj_example_236/HI
- mprj/user_proj_example_237/HI
- mprj/user_proj_example_238/HI
- mprj/user_proj_example_239/HI
- mprj/user_proj_example_240/HI
- mprj/user_proj_example_241/HI
- mprj/user_proj_example_242/HI
- mprj/user_proj_example_243/HI
- mprj/user_proj_example_244/HI
- mprj/user_proj_example_245/HI
- mprj/user_proj_example_246/HI
- mprj/user_proj_example_247/HI
- mprj/user_proj_example_248/HI
- mprj/user_proj_example_249/HI
- mprj/user_proj_example_250/HI
- mprj/user_proj_example_251/HI
- mprj/user_proj_example_252/HI
- mprj/user_proj_example_253/HI
- mprj/user_proj_example_254/HI
- mprj/user_proj_example_255/HI
- mprj/user_proj_example_256/HI
- mprj/user_proj_example_257/HI
- mprj/user_proj_example_258/HI
- mprj/user_proj_example_259/HI
- mprj/user_proj_example_260/HI
- mprj/user_proj_example_261/HI
- mprj/user_proj_example_262/HI
- mprj/user_proj_example_263/HI
- mprj/user_proj_example_264/HI
- mprj/user_proj_example_265/HI
- mprj/user_proj_example_266/HI
- mprj/user_proj_example_267/HI
- mprj/user_proj_example_268/HI
- mprj/user_proj_example_269/HI
- mprj/user_proj_example_270/HI
- mprj/user_proj_example_271/HI
+ mprj/_6676__480/HI
+ mprj/_6677__481/HI
+ mprj/_6678__482/HI
+ mprj/_6679__483/HI
+ mprj/_6680__484/HI
+ mprj/_6681__485/HI
+ mprj/_6682__486/HI
+ mprj/_6683__487/HI
+ mprj/_6684__488/HI
+ mprj/_6685__489/HI
+ mprj/clkload0/Y
+ mprj/clkload1/Y
+ mprj/clkload2/Y
+ mprj/user_proj_temp_sensor_352/HI
+ mprj/user_proj_temp_sensor_353/HI
+ mprj/user_proj_temp_sensor_354/HI
+ mprj/user_proj_temp_sensor_355/HI
+ mprj/user_proj_temp_sensor_356/HI
+ mprj/user_proj_temp_sensor_357/HI
+ mprj/user_proj_temp_sensor_358/HI
+ mprj/user_proj_temp_sensor_359/HI
+ mprj/user_proj_temp_sensor_360/HI
+ mprj/user_proj_temp_sensor_361/HI
+ mprj/user_proj_temp_sensor_362/HI
+ mprj/user_proj_temp_sensor_363/HI
+ mprj/user_proj_temp_sensor_364/HI
+ mprj/user_proj_temp_sensor_365/HI
+ mprj/user_proj_temp_sensor_366/HI
+ mprj/user_proj_temp_sensor_367/HI
+ mprj/user_proj_temp_sensor_368/HI
+ mprj/user_proj_temp_sensor_369/HI
+ mprj/user_proj_temp_sensor_370/HI
+ mprj/user_proj_temp_sensor_371/HI
+ mprj/user_proj_temp_sensor_372/HI
+ mprj/user_proj_temp_sensor_373/HI
+ mprj/user_proj_temp_sensor_374/HI
+ mprj/user_proj_temp_sensor_375/HI
+ mprj/user_proj_temp_sensor_376/HI
+ mprj/user_proj_temp_sensor_377/HI
+ mprj/user_proj_temp_sensor_378/HI
+ mprj/user_proj_temp_sensor_379/HI
+ mprj/user_proj_temp_sensor_380/HI
+ mprj/user_proj_temp_sensor_381/HI
+ mprj/user_proj_temp_sensor_382/HI
+ mprj/user_proj_temp_sensor_383/HI
+ mprj/user_proj_temp_sensor_384/HI
+ mprj/user_proj_temp_sensor_385/HI
+ mprj/user_proj_temp_sensor_386/HI
+ mprj/user_proj_temp_sensor_387/HI
+ mprj/user_proj_temp_sensor_388/HI
+ mprj/user_proj_temp_sensor_389/HI
+ mprj/user_proj_temp_sensor_390/HI
+ mprj/user_proj_temp_sensor_391/HI
+ mprj/user_proj_temp_sensor_392/HI
+ mprj/user_proj_temp_sensor_393/HI
+ mprj/user_proj_temp_sensor_394/HI
+ mprj/user_proj_temp_sensor_395/HI
+ mprj/user_proj_temp_sensor_396/HI
+ mprj/user_proj_temp_sensor_397/HI
+ mprj/user_proj_temp_sensor_398/HI
+ mprj/user_proj_temp_sensor_399/HI
+ mprj/user_proj_temp_sensor_400/HI
+ mprj/user_proj_temp_sensor_401/HI
+ mprj/user_proj_temp_sensor_402/HI
+ mprj/user_proj_temp_sensor_403/HI
+ mprj/user_proj_temp_sensor_404/HI
+ mprj/user_proj_temp_sensor_405/HI
+ mprj/user_proj_temp_sensor_406/HI
+ mprj/user_proj_temp_sensor_407/HI
+ mprj/user_proj_temp_sensor_408/HI
+ mprj/user_proj_temp_sensor_409/HI
+ mprj/user_proj_temp_sensor_410/HI
+ mprj/user_proj_temp_sensor_411/HI
+ mprj/user_proj_temp_sensor_412/HI
+ mprj/user_proj_temp_sensor_413/HI
+ mprj/user_proj_temp_sensor_414/HI
+ mprj/user_proj_temp_sensor_415/HI
+ mprj/user_proj_temp_sensor_416/HI
+ mprj/user_proj_temp_sensor_417/HI
+ mprj/user_proj_temp_sensor_418/HI
+ mprj/user_proj_temp_sensor_419/HI
+ mprj/user_proj_temp_sensor_420/HI
+ mprj/user_proj_temp_sensor_421/HI
+ mprj/user_proj_temp_sensor_422/HI
+ mprj/user_proj_temp_sensor_423/HI
+ mprj/user_proj_temp_sensor_424/HI
+ mprj/user_proj_temp_sensor_425/HI
+ mprj/user_proj_temp_sensor_426/HI
+ mprj/user_proj_temp_sensor_427/HI
+ mprj/user_proj_temp_sensor_428/HI
+ mprj/user_proj_temp_sensor_429/HI
+ mprj/user_proj_temp_sensor_430/HI
+ mprj/user_proj_temp_sensor_431/HI
+ mprj/user_proj_temp_sensor_432/HI
+ mprj/user_proj_temp_sensor_433/HI
+ mprj/user_proj_temp_sensor_434/HI
+ mprj/user_proj_temp_sensor_435/HI
+ mprj/user_proj_temp_sensor_436/HI
+ mprj/user_proj_temp_sensor_437/HI
+ mprj/user_proj_temp_sensor_438/HI
+ mprj/user_proj_temp_sensor_439/HI
+ mprj/user_proj_temp_sensor_440/HI
+ mprj/user_proj_temp_sensor_441/HI
+ mprj/user_proj_temp_sensor_442/HI
+ mprj/user_proj_temp_sensor_443/HI
+ mprj/user_proj_temp_sensor_444/HI
+ mprj/user_proj_temp_sensor_445/HI
+ mprj/user_proj_temp_sensor_446/HI
+ mprj/user_proj_temp_sensor_447/HI
+ mprj/user_proj_temp_sensor_448/HI
+ mprj/user_proj_temp_sensor_449/HI
+ mprj/user_proj_temp_sensor_450/HI
+ mprj/user_proj_temp_sensor_451/HI
+ mprj/user_proj_temp_sensor_452/HI
+ mprj/user_proj_temp_sensor_453/HI
+ mprj/user_proj_temp_sensor_454/HI
+ mprj/user_proj_temp_sensor_455/HI
+ mprj/user_proj_temp_sensor_456/HI
+ mprj/user_proj_temp_sensor_457/HI
+ mprj/user_proj_temp_sensor_458/HI
+ mprj/user_proj_temp_sensor_459/HI
+ mprj/user_proj_temp_sensor_460/HI
+ mprj/user_proj_temp_sensor_461/HI
+ mprj/user_proj_temp_sensor_462/HI
+ mprj/user_proj_temp_sensor_463/HI
+ mprj/user_proj_temp_sensor_464/HI
+ mprj/user_proj_temp_sensor_465/HI
+ mprj/user_proj_temp_sensor_466/HI
+ mprj/user_proj_temp_sensor_467/HI
+ mprj/user_proj_temp_sensor_468/HI
+ mprj/user_proj_temp_sensor_469/HI
+ mprj/user_proj_temp_sensor_470/HI
+ mprj/user_proj_temp_sensor_471/HI
+ mprj/user_proj_temp_sensor_472/HI
+ mprj/user_proj_temp_sensor_473/HI
+ mprj/user_proj_temp_sensor_474/HI
+ mprj/user_proj_temp_sensor_475/HI
+ mprj/user_proj_temp_sensor_476/HI
+ mprj/user_proj_temp_sensor_477/HI
+ mprj/user_proj_temp_sensor_478/HI
+ mprj/user_proj_temp_sensor_479/HI
+ mprj/user_proj_temp_sensor_490/LO
+ mprj/user_proj_temp_sensor_491/LO
+ mprj/user_proj_temp_sensor_492/LO
+ mprj/user_proj_temp_sensor_493/LO
+ mprj/user_proj_temp_sensor_494/LO
+ mprj/user_proj_temp_sensor_495/LO
+ mprj/user_proj_temp_sensor_496/LO
+ mprj/user_proj_temp_sensor_497/LO
+ mprj/user_proj_temp_sensor_498/LO
+ mprj/user_proj_temp_sensor_499/LO
+ mprj/user_proj_temp_sensor_500/LO
+ mprj/user_proj_temp_sensor_501/LO
+ mprj/user_proj_temp_sensor_502/LO
+ mprj/user_proj_temp_sensor_503/LO
+ mprj/user_proj_temp_sensor_504/LO
+ mprj/user_proj_temp_sensor_505/LO
+ mprj/user_proj_temp_sensor_506/LO
+ mprj/user_proj_temp_sensor_507/LO
+ mprj/user_proj_temp_sensor_508/LO
 Found 0 partially unannotated drivers.
 
 ===========================================================================
-max slew violation count 0
-max fanout violation count 31
-max cap violation count 0
+max slew violation count 168
+max fanout violation count 11
+max cap violation count 83
 ============================================================================
 
 ===========================================================================
@@ -415,7 +630,156 @@ Warning: There are 68 input ports missing set_input_delay.
   io_in[8]
   io_in[9]
   user_clock2
-Warning: There are 236 unconstrained endpoints.
+Warning: There are 148 unclocked register/latch pins.
+  mprj/_6302_/CLK
+  mprj/_6303_/CLK
+  mprj/_6304_/CLK
+  mprj/_6337_/CLK
+  mprj/_6338_/CLK
+  mprj/_6339_/CLK
+  mprj/_6340_/CLK
+  mprj/_6341_/CLK
+  mprj/_6342_/CLK
+  mprj/_6343_/CLK
+  mprj/_6344_/CLK
+  mprj/_6345_/CLK
+  mprj/_6346_/CLK
+  mprj/_6347_/CLK
+  mprj/_6348_/CLK
+  mprj/_6349_/CLK
+  mprj/_6350_/CLK
+  mprj/_6351_/CLK
+  mprj/_6352_/CLK
+  mprj/_6353_/CLK
+  mprj/_6354_/CLK
+  mprj/_6355_/CLK
+  mprj/_6356_/CLK
+  mprj/_6357_/CLK
+  mprj/_6358_/CLK
+  mprj/_6359_/CLK
+  mprj/_6360_/CLK
+  mprj/_6361_/CLK
+  mprj/_6362_/CLK
+  mprj/_6363_/CLK
+  mprj/_6364_/CLK
+  mprj/_6365_/CLK
+  mprj/_6366_/CLK
+  mprj/_6367_/CLK
+  mprj/_6368_/CLK
+  mprj/_6369_/CLK
+  mprj/_6370_/CLK
+  mprj/_6371_/CLK
+  mprj/_6372_/CLK
+  mprj/_6373_/CLK
+  mprj/_6374_/CLK
+  mprj/_6375_/CLK
+  mprj/_6376_/CLK
+  mprj/_6377_/CLK
+  mprj/_6378_/CLK
+  mprj/_6379_/CLK
+  mprj/_6380_/CLK
+  mprj/_6381_/CLK
+  mprj/_6382_/CLK
+  mprj/_6383_/CLK
+  mprj/_6384_/CLK
+  mprj/_6385_/CLK
+  mprj/_6386_/CLK
+  mprj/_6387_/CLK
+  mprj/_6388_/CLK
+  mprj/_6389_/CLK
+  mprj/_6390_/CLK
+  mprj/_6391_/CLK
+  mprj/_6392_/CLK
+  mprj/_6393_/CLK
+  mprj/_6394_/CLK
+  mprj/_6395_/CLK
+  mprj/_6396_/CLK
+  mprj/_6397_/CLK
+  mprj/_6398_/CLK
+  mprj/_6399_/CLK
+  mprj/_6400_/CLK
+  mprj/_6401_/CLK
+  mprj/_6402_/CLK
+  mprj/_6403_/CLK
+  mprj/_6404_/CLK
+  mprj/_6405_/CLK
+  mprj/_6406_/CLK
+  mprj/_6407_/CLK
+  mprj/_6408_/CLK
+  mprj/_6409_/CLK
+  mprj/_6410_/CLK
+  mprj/_6411_/CLK
+  mprj/_6412_/CLK
+  mprj/_6413_/CLK
+  mprj/_6414_/CLK
+  mprj/_6415_/CLK
+  mprj/_6416_/CLK
+  mprj/_6417_/CLK
+  mprj/_6418_/CLK
+  mprj/_6419_/CLK
+  mprj/_6420_/CLK
+  mprj/_6421_/CLK
+  mprj/_6422_/CLK
+  mprj/_6423_/CLK
+  mprj/_6424_/CLK
+  mprj/_6425_/CLK
+  mprj/_6426_/CLK
+  mprj/_6427_/CLK
+  mprj/_6428_/CLK
+  mprj/_6429_/CLK
+  mprj/_6430_/CLK
+  mprj/_6431_/CLK
+  mprj/_6432_/CLK
+  mprj/_6433_/CLK
+  mprj/_6434_/CLK
+  mprj/_6435_/CLK
+  mprj/_6436_/CLK
+  mprj/_6437_/CLK
+  mprj/_6438_/CLK
+  mprj/_6439_/CLK
+  mprj/_6440_/CLK
+  mprj/_6441_/CLK
+  mprj/_6442_/CLK
+  mprj/_6443_/CLK
+  mprj/_6444_/CLK
+  mprj/_6445_/CLK
+  mprj/_6446_/CLK
+  mprj/_6447_/CLK
+  mprj/_6448_/CLK
+  mprj/_6449_/CLK
+  mprj/_6450_/CLK
+  mprj/_6451_/CLK
+  mprj/_6452_/CLK
+  mprj/_6453_/CLK
+  mprj/_6454_/CLK
+  mprj/_6455_/CLK
+  mprj/_6456_/CLK
+  mprj/_6457_/CLK
+  mprj/_6458_/CLK
+  mprj/_6459_/CLK
+  mprj/_6461_/CLK
+  mprj/_6484_/CLK
+  mprj/_6485_/CLK
+  mprj/_6486_/CLK
+  mprj/_6487_/CLK
+  mprj/_6488_/CLK
+  mprj/_6489_/CLK
+  mprj/_6490_/CLK
+  mprj/_6491_/CLK
+  mprj/_6492_/CLK
+  mprj/_6493_/CLK
+  mprj/_6494_/CLK
+  mprj/_6495_/CLK
+  mprj/_6496_/CLK
+  mprj/_6497_/CLK
+  mprj/_6498_/CLK
+  mprj/_6499_/CLK
+  mprj/_6500_/CLK
+  mprj/_6501_/CLK
+  mprj/_6502_/CLK
+  mprj/_6503_/CLK
+  mprj/_6504_/CLK
+Warning: There are 404 unconstrained endpoints.
   analog_io[0]
   analog_io[10]
   analog_io[11]
@@ -521,6 +885,7 @@ Warning: There are 236 unconstrained endpoints.
   io_out[7]
   io_out[8]
   io_out[9]
+  la_data_out[0]
   la_data_out[100]
   la_data_out[101]
   la_data_out[102]
@@ -531,6 +896,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[107]
   la_data_out[108]
   la_data_out[109]
+  la_data_out[10]
   la_data_out[110]
   la_data_out[111]
   la_data_out[112]
@@ -541,6 +907,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[117]
   la_data_out[118]
   la_data_out[119]
+  la_data_out[11]
   la_data_out[120]
   la_data_out[121]
   la_data_out[122]
@@ -549,10 +916,15 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[125]
   la_data_out[126]
   la_data_out[127]
+  la_data_out[12]
+  la_data_out[13]
+  la_data_out[14]
+  la_data_out[15]
   la_data_out[16]
   la_data_out[17]
   la_data_out[18]
   la_data_out[19]
+  la_data_out[1]
   la_data_out[20]
   la_data_out[21]
   la_data_out[22]
@@ -563,6 +935,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[27]
   la_data_out[28]
   la_data_out[29]
+  la_data_out[2]
   la_data_out[30]
   la_data_out[31]
   la_data_out[32]
@@ -573,6 +946,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[37]
   la_data_out[38]
   la_data_out[39]
+  la_data_out[3]
   la_data_out[40]
   la_data_out[41]
   la_data_out[42]
@@ -583,6 +957,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[47]
   la_data_out[48]
   la_data_out[49]
+  la_data_out[4]
   la_data_out[50]
   la_data_out[51]
   la_data_out[52]
@@ -593,6 +968,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[57]
   la_data_out[58]
   la_data_out[59]
+  la_data_out[5]
   la_data_out[60]
   la_data_out[61]
   la_data_out[62]
@@ -603,6 +979,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[67]
   la_data_out[68]
   la_data_out[69]
+  la_data_out[6]
   la_data_out[70]
   la_data_out[71]
   la_data_out[72]
@@ -613,6 +990,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[77]
   la_data_out[78]
   la_data_out[79]
+  la_data_out[7]
   la_data_out[80]
   la_data_out[81]
   la_data_out[82]
@@ -623,6 +1001,7 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[87]
   la_data_out[88]
   la_data_out[89]
+  la_data_out[8]
   la_data_out[90]
   la_data_out[91]
   la_data_out[92]
@@ -633,9 +1012,11 @@ Warning: There are 236 unconstrained endpoints.
   la_data_out[97]
   la_data_out[98]
   la_data_out[99]
+  la_data_out[9]
   user_irq[0]
   user_irq[1]
   user_irq[2]
+  wbs_ack_o
   wbs_dat_o[16]
   wbs_dat_o[17]
   wbs_dat_o[18]
@@ -652,3 +1033,154 @@ Warning: There are 236 unconstrained endpoints.
   wbs_dat_o[29]
   wbs_dat_o[30]
   wbs_dat_o[31]
+  mprj/_6302_/D
+  mprj/_6303_/D
+  mprj/_6304_/D
+  mprj/_6337_/D
+  mprj/_6338_/D
+  mprj/_6339_/D
+  mprj/_6340_/D
+  mprj/_6341_/D
+  mprj/_6342_/D
+  mprj/_6343_/D
+  mprj/_6344_/D
+  mprj/_6345_/D
+  mprj/_6346_/D
+  mprj/_6347_/D
+  mprj/_6348_/D
+  mprj/_6349_/D
+  mprj/_6350_/D
+  mprj/_6351_/D
+  mprj/_6352_/D
+  mprj/_6353_/D
+  mprj/_6354_/D
+  mprj/_6355_/D
+  mprj/_6356_/D
+  mprj/_6357_/D
+  mprj/_6358_/D
+  mprj/_6359_/D
+  mprj/_6360_/D
+  mprj/_6361_/D
+  mprj/_6362_/D
+  mprj/_6363_/D
+  mprj/_6364_/D
+  mprj/_6365_/D
+  mprj/_6366_/D
+  mprj/_6367_/D
+  mprj/_6368_/D
+  mprj/_6369_/D
+  mprj/_6370_/D
+  mprj/_6371_/D
+  mprj/_6372_/D
+  mprj/_6373_/D
+  mprj/_6374_/D
+  mprj/_6375_/D
+  mprj/_6376_/D
+  mprj/_6377_/D
+  mprj/_6378_/D
+  mprj/_6379_/D
+  mprj/_6380_/D
+  mprj/_6381_/D
+  mprj/_6382_/D
+  mprj/_6383_/D
+  mprj/_6384_/D
+  mprj/_6385_/D
+  mprj/_6386_/D
+  mprj/_6387_/D
+  mprj/_6388_/D
+  mprj/_6389_/D
+  mprj/_6390_/D
+  mprj/_6391_/D
+  mprj/_6392_/D
+  mprj/_6393_/D
+  mprj/_6394_/D
+  mprj/_6395_/D
+  mprj/_6396_/D
+  mprj/_6397_/D
+  mprj/_6398_/D
+  mprj/_6399_/D
+  mprj/_6400_/D
+  mprj/_6401_/D
+  mprj/_6402_/D
+  mprj/_6403_/D
+  mprj/_6404_/D
+  mprj/_6405_/D
+  mprj/_6406_/D
+  mprj/_6407_/D
+  mprj/_6408_/D
+  mprj/_6409_/D
+  mprj/_6410_/D
+  mprj/_6411_/D
+  mprj/_6412_/D
+  mprj/_6413_/D
+  mprj/_6414_/D
+  mprj/_6415_/D
+  mprj/_6416_/D
+  mprj/_6417_/D
+  mprj/_6418_/D
+  mprj/_6419_/D
+  mprj/_6420_/D
+  mprj/_6421_/D
+  mprj/_6422_/D
+  mprj/_6423_/D
+  mprj/_6424_/D
+  mprj/_6425_/D
+  mprj/_6426_/D
+  mprj/_6427_/D
+  mprj/_6428_/D
+  mprj/_6429_/D
+  mprj/_6430_/D
+  mprj/_6431_/D
+  mprj/_6432_/D
+  mprj/_6433_/D
+  mprj/_6434_/D
+  mprj/_6435_/D
+  mprj/_6436_/D
+  mprj/_6437_/D
+  mprj/_6438_/D
+  mprj/_6439_/D
+  mprj/_6440_/D
+  mprj/_6441_/D
+  mprj/_6442_/D
+  mprj/_6443_/D
+  mprj/_6444_/D
+  mprj/_6445_/D
+  mprj/_6446_/D
+  mprj/_6447_/D
+  mprj/_6448_/D
+  mprj/_6449_/D
+  mprj/_6450_/D
+  mprj/_6451_/D
+  mprj/_6452_/D
+  mprj/_6453_/D
+  mprj/_6454_/D
+  mprj/_6455_/D
+  mprj/_6456_/D
+  mprj/_6457_/D
+  mprj/_6458_/D
+  mprj/_6459_/D
+  mprj/_6460_/D
+  mprj/_6461_/D
+  mprj/_6479_/D
+  mprj/_6480_/D
+  mprj/_6484_/D
+  mprj/_6485_/D
+  mprj/_6486_/D
+  mprj/_6487_/D
+  mprj/_6488_/D
+  mprj/_6489_/D
+  mprj/_6490_/D
+  mprj/_6491_/D
+  mprj/_6492_/D
+  mprj/_6493_/D
+  mprj/_6494_/D
+  mprj/_6495_/D
+  mprj/_6496_/D
+  mprj/_6497_/D
+  mprj/_6498_/D
+  mprj/_6499_/D
+  mprj/_6500_/D
+  mprj/_6501_/D
+  mprj/_6502_/D
+  mprj/_6503_/D
+  mprj/_6504_/D

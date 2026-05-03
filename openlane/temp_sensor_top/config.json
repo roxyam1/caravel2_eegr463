@@ -1,0 +1,18 @@
+{
+   
+    "DESIGN_NAME": "temp_sensor_top",
+
+    "VERILOG_FILES": ["dir::src/temp_sensor_top.v",
+    "dir::src/temp_reader.v",
+    "dir::src/temp_filter.v",
+    "dir::src/temp_conversion.v",
+    "dir::src/sar_adc.v",
+    "dir::src/cal_regs.v",
+    "dir::src/uart_tx.v"
+
+
+],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.0,
+    "DESIGN_IS_CORE": true
+}
